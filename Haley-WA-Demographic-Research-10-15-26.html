@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+/* Theme: follows the viewer's system by default; the toggle saves an override
+   (shared by every report on this site). Sets data-theme on <html>. */
+(function(){var k='goal-theme',r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');
+function saved(){try{var s=localStorage.getItem(k);return s==='light'||s==='dark'?s:null;}catch(e){return null;}}
+function sys(){return m.matches?'dark':'light';}
+r.setAttribute('data-theme',saved()||sys());
+var onSys=function(){if(!saved())r.setAttribute('data-theme',sys());};
+if(m.addEventListener)m.addEventListener('change',onSys);else if(m.addListener)m.addListener(onSys);
+window.goalToggleTheme=function(){var n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);
+try{if(n===sys())localStorage.removeItem(k);else localStorage.setItem(k,n);}catch(e){}};})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haley Insurance Agency &middot; Washington Demographic Research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#057BE5; --blue-hover:#0C6EC5; --sky:#308ED6; --mint:#3BEECA; --mint-d:#0fae8f;
+  --navy:#00172D; --navy-2:#062c4e; --navy-deep:#001020;
+  --ink:#0F1B2D; --body:#2B3442; --muted:#6A7482;
+  --white:#fff; --off:#F8FAFC; --gray:#EFF2F7; --divider:#EDF1F5; --line:#E2E8F0;
+  --success:#2BBF7A; --warning:#F0A93B; --error:#E5484D;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--gray);color:var(--body);line-height:1.55;}
+.shell{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:288px 1fr;min-height:100vh;background:var(--white);}
+.side{background:var(--navy);color:#cfe0ee;padding:34px 30px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;}
+.backbtn{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-bottom:24px;font-size:12.5px;font-weight:600;color:#cfe0ee;text-decoration:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);padding:7px 13px 7px 11px;border-radius:9px;transition:background .15s,border-color .15s,color .15s;}
+  .backbtn svg{width:14px;height:14px;flex-shrink:0;}
+.backbtn:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.3);color:#fff;}
+.side .logo{height:30px;align-self:flex-start;margin-bottom:38px;}
+.side .eb{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#2D90EE;}
+.side h1{font-size:27px;font-weight:900;color:#fff;line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px;}
+.side .who{font-size:13px;color:#a7c2da;line-height:1.6;}
+.side .who b{color:#fff;font-weight:600;}
+.side nav{margin-top:38px;display:flex;flex-direction:column;gap:2px;}
+.side nav a{font-size:13.5px;color:#9fbcd6;text-decoration:none;padding:9px 12px;border-radius:8px;display:flex;align-items:center;gap:11px;transition:background .15s,color .15s;}
+.side nav a:hover{background:rgba(255,255,255,.06);color:#fff;text-decoration:none;}
+.side nav a .dot{width:6px;height:6px;border-radius:50%;background:#3a6386;flex-shrink:0;}
+.side nav a:hover .dot{background:var(--mint);}
+.side .foot{margin-top:auto;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:11px;color:#6f93b3;line-height:1.6;}
+.main{padding:46px 52px 60px;}
+.block{margin-bottom:46px;scroll-margin-top:24px;}
+.bhead{display:flex;align-items:center;gap:12px;margin-bottom:20px;}
+.bhead .ix{font-size:12px;font-weight:800;color:var(--blue);font-variant-numeric:tabular-nums;background:#E6F1FD;padding:4px 9px;border-radius:6px;}
+.bhead h2{font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-.01em;}
+.bhead p{font-size:13.5px;color:var(--muted);margin-top:3px;}
+.exec{background:var(--off);border:1px solid var(--line);border-radius:14px;padding:24px 28px;margin-bottom:46px;}
+.exec p{font-size:15.5px;line-height:1.62;color:var(--body);}
+.exec p b{color:var(--ink);font-weight:700;}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.kc{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--white);}
+.kc .v{font-size:26px;font-weight:900;color:var(--ink);letter-spacing:-.02em;line-height:1;}
+.kc .k{font-size:12.5px;color:var(--body);font-weight:600;margin-top:9px;}
+.kc .d{font-size:11.5px;color:var(--muted);margin-top:2px;}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.split3{display:grid;grid-template-columns:300px 1fr;gap:18px;}
+.splitm{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;}
+.panel{border:1px solid var(--line);border-radius:14px;padding:24px;background:var(--white);}
+.panel .pt{font-size:13px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin-bottom:18px;}
+.cfg{list-style:none;}
+.cfg li{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--divider);font-size:13.5px;}
+.cfg li:last-child{border-bottom:none;}
+.cfg .ck{flex-shrink:0;width:126px;font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;padding-top:2px;}
+.cfg .cv{color:var(--body);}
+.cfg .cv b{color:var(--ink);font-weight:700;}
+.tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;}
+.tag.blue{background:#E3F0FD;color:var(--blue-hover);} .tag.mint{background:#D6F7EE;color:var(--mint-d);} .tag.amber{background:#FDF0DA;color:#9a6712;}
+.tag.red{background:#FBE2E3;color:#9E1B22;} .tag.gold{background:#FFF3D6;color:#8a6207;} .tag.green{background:#DCF5EA;color:#1b7a4e;}
+.mtable{width:100%;border-collapse:collapse;}
+.mtable th{font-size:10.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:0 10px 12px 0;border-bottom:1px solid var(--line);}
+.mtable th.r,.mtable td.r{text-align:right;}
+.mtable td{padding:11px 10px 11px 0;border-bottom:1px solid var(--divider);font-size:13px;color:var(--body);vertical-align:top;font-variant-numeric:tabular-nums;}
+.mtable tr:last-child td{border-bottom:none;}
+.mtable .nm{font-weight:700;color:var(--ink);}
+.mtable .sub{font-size:11px;color:var(--muted);}
+.fpanel{border:1px solid var(--line);border-radius:14px;padding:26px 28px;background:var(--white);}
+.fstep{display:flex;align-items:center;gap:16px;margin-bottom:11px;}
+.fstep .lab{width:170px;flex-shrink:0;text-align:right;font-size:12.5px;font-weight:600;color:var(--ink);}
+.fstep .lab small{display:block;font-weight:500;color:var(--muted);font-size:10.5px;}
+.fbar{flex:1;height:30px;background:var(--gray);border-radius:7px;overflow:hidden;}
+.fbar i{display:flex;align-items:center;height:100%;border-radius:7px;width:0;color:#fff;font-weight:800;font-size:12.5px;padding-left:11px;transition:width 1.1s cubic-bezier(.2,.7,.2,1);white-space:nowrap;}
+.fbar i.dk{color:#0f3557;}
+.fstep .pct{width:20px;flex-shrink:0;}
+.fnote{font-size:13px;color:var(--muted);line-height:1.6;margin-top:18px;padding-top:16px;border-top:1px solid var(--divider);}
+.fnote b{color:var(--ink);font-weight:700;}
+.mapwrap{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--white);}
+.maplegend{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px;padding-top:14px;border-top:1px solid var(--divider);font-size:12px;color:var(--body);}
+.maplegend .li{display:flex;align-items:center;gap:7px;font-weight:600;}
+.maplegend .sw{width:11px;height:11px;border-radius:50%;flex-shrink:0;}
+@media print{
+  body{background:#fff;} .shell{display:block;max-width:none;}
+  .side{position:static;height:auto;flex-direction:row;align-items:center;justify-content:space-between;padding:20px 30px;}
+  .side nav,.side .foot,.side .backbtn{display:none;} .side h1{margin:0;}
+  .kc,.fpanel,.panel,.mapwrap{break-inside:avoid;}
+}
+@media(max-width:900px){
+  .shell{grid-template-columns:1fr;}
+  .side{position:static;height:auto;}
+  .side nav{display:none;}
+  .main{padding:32px 22px;}
+  .kgrid{grid-template-columns:1fr 1fr;}
+  .split,.split3,.splitm{grid-template-columns:1fr;}
+}
+@media(max-width:560px){ .kgrid{grid-template-columns:1fr;} .fstep .lab{width:110px;} }
+
+/* ---------- Theme toggle (shared across reports) ---------- */
+:root[data-theme="light"]{color-scheme:light;} :root[data-theme="dark"]{color-scheme:dark;}
+.theme-toggle{position:fixed;top:16px;right:16px;z-index:1000;width:40px;height:40px;border-radius:9999px;display:flex;align-items:center;justify-content:center;cursor:pointer;
+  background:#ffffff;color:#334155;border:1px solid #dbe2ec;box-shadow:0 2px 8px rgba(15,23,42,.12);transition:background .15s,color .15s,border-color .15s;}
+.theme-toggle:hover{color:#057be5;border-color:#94a3b8;}
+.theme-toggle:focus-visible{outline:2px solid #057be5;outline-offset:2px;}
+.theme-toggle svg{width:18px;height:18px;}
+.theme-toggle .i-sun{display:none;}
+:root[data-theme="dark"] .theme-toggle{background:#151a1e;color:#e2e8f0;border-color:#334155;box-shadow:0 2px 10px rgba(0,0,0,.4);}
+:root[data-theme="dark"] .theme-toggle:hover{color:#339fff;border-color:#64748b;}
+:root[data-theme="dark"] .theme-toggle .i-sun{display:block;} :root[data-theme="dark"] .theme-toggle .i-moon{display:none;}
+@media print{ .theme-toggle{display:none !important;} }
+
+/* ---------- Dark mode (screen only; print stays light) ---------- */
+@media screen{
+:root[data-theme="dark"]{
+  --ink:#F1F5F9; --body:#CBD5E1; --muted:#94A3B8;
+  --white:#0d1117; --off:#151a1e; --gray:#1b2229; --divider:#1e293b; --line:#263241;
+  --blue-hover:#5cb0ff; --mint-d:#3BEECA;
+}
+:root[data-theme="dark"] body{background:#080c10;}
+:root[data-theme="dark"] .bhead .ix{background:rgba(5,123,229,.16);}
+:root[data-theme="dark"] .tag.blue{background:rgba(5,123,229,.16);}
+:root[data-theme="dark"] .tag.mint{background:rgba(59,238,202,.12);}
+:root[data-theme="dark"] .tag.amber{background:rgba(240,169,59,.14);color:#f2b65a;}
+:root[data-theme="dark"] .tag.red{background:rgba(229,72,77,.14);color:#ff8a8f;}
+:root[data-theme="dark"] .tag.gold{background:rgba(240,169,59,.14);color:#f2b65a;}
+:root[data-theme="dark"] .tag.green{background:rgba(43,191,122,.13);color:#4ade80;}
+:root[data-theme="dark"] .main [fill="#0F1B2D"]{fill:#e2e8f0;}
+:root[data-theme="dark"] .main [fill="#E3E8EF"]{fill:#5b6b80;}
+:root[data-theme="dark"] .main [stroke="#fff"]{stroke:#0d1117;}
+}
+@media(max-width:900px){ .main,.split>*,.splitm>*,.kgrid>*{min-width:0;} .panel{overflow-x:auto;} }
+@media screen{ :root[data-theme="dark"] .main [fill="#EFF2F7"]{fill:#1b2229;} }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <aside class="side">
+    <a class="backbtn" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>All reports</a>
+    <svg class="logo" viewBox="0 0 501.8 135" role="img" aria-label="GOAL" xmlns="http://www.w3.org/2000/svg"><path fill="#ffffff" fill-rule="evenodd" d="M60.4 134.9C59.9 134.8 58.3 134.7 56.8 134.6C37.6 133 21.1 123.6 11.2 108.5C5.3 99.5 2.1 90.3 0.7 77.9C0.2 73.6 0.2 62 0.7 57.7C1.8 47.8 4.2 39.8 8.2 32.2C11.4 26.3 14.6 22 19.4 17.3C29.5 7.5 42.8 1.7 58 0.4C61.5 0.1 70.6 0.3 73.8 0.7C91.4 3 105.9 11.5 114.4 24.3C116.3 27.1 118.2 30.9 119.3 33.7C120.2 36.1 121.3 40.2 121.6 42.5C121.7 43.4 121.8 44.3 121.9 44.7L122 45.2L103.9 45.2L85.9 45.2L85.6 44.2C85.5 43.7 84.9 42.4 84.4 41.2C83.6 39.6 83 38.8 81.8 37.5C79.9 35.5 78.8 34.7 76.7 33.6C73.4 32 69.6 31.2 65 31.2C49.4 31.2 39.6 41.3 37.3 59.4C36.6 64.7 36.7 71.9 37.5 77.1C39 87.3 42.8 94.6 48.7 99.1C54.3 103.3 62 104.8 71.1 103.5C80.3 102.2 86.3 97.6 88.3 90.5C88.8 88.8 89.2 85.7 89.1 85.4C89 85.3 83.6 85.2 77.1 85.2L65.2 85.2L65.2 72.5L65.2 59.8L94.3 59.8L123.4 59.8L123.3 72.7C123.3 86.3 123.2 86.8 122.2 92.1C119 108.3 109 121.3 94.3 128.5C87.5 131.8 80.7 133.7 72.5 134.6C70.4 134.8 62 135 60.4 134.9ZM265.2 133.1C265.2 133 286.7 67.7 306.2 8.6L308.4 2L332.9 2L357.3 2.1L378.9 67.6L400.5 133.1L381.3 133.2C366 133.2 362.1 133.2 362 133C362 132.8 360.2 127.2 358.2 120.4L354.5 108.1L332.8 108L311.2 108L311 108.7C310.9 109.2 309.2 114.8 307.2 121.3L303.7 133.1L284.4 133.2C273.9 133.2 265.2 133.1 265.2 133.1ZM413 67.6L413 2L430.9 2L448.8 2L448.8 53.2L448.8 104.4L475.3 104.4L501.8 104.4L501.8 118.8L501.8 133.2L457.4 133.2L413
+133.2L413 67.6ZM346.3 81C346.2 80.7 343.3 71 339.8 59.4C336.3 47.8 333.3 38.2 333.2 38.1C332.5 37.5 332.5 37.7 325.9 59.5C322.3 71.3 319.4 81 319.4 81.2C319.4 81.3 322.2 81.4 332.9 81.4L346.4 81.4L346.3 81Z"/><path fill="#057BE5" fill-rule="evenodd" d="M197.6 133.5C194.1 133.2 187.9 132.2 187.7 131.9C187.6 131.8 191.7 119.4 191.9 119.2C191.9 119.2 192.8 119.3 193.8 119.5C201.9 120.8 210.5 120.2 218.5 117.5C226.6 114.8 233.4 110.7 239.3 104.7C246 97.9 250.6 89.8 253 80.5C254.2 75.6 254.5 73.4 254.5 67.8C254.5 61.4 253.9 57.4 252.1 51.8C249.5 43.7 245.3 36.9 239.2 30.8C235.5 27.1 231.5 24.1 227.3 21.8C226.4 21.3 225.7 20.9 225.6 20.9C225.6 20.8 229.1 10.2 229.8 8.4L230 8L231.6 8.8C244.8 15.4 255.5 26.4 261.8 39.7C264.6 45.6 266.4 51.5 267.4 58.3C268 61.9 268.2 69.7 267.8 73.6C266.4 89.5 259.5 103.9 248.1 115C244.9 118.1 242.4 120.1 238.5 122.7C235.2 124.9 229.8 127.7 226.1 129.2C221.5 131 215.9 132.4 210.6 133.1C208.2 133.4 199.7 133.7 197.6 133.5ZM171.5 126C154.2 116.9 141.8 100.5 137.8 81.5C136.2 73.9 136 65.6 137.1 57.8C139.7 40.4 149.7 24.3 164.3 13.9C172.6 8 182.2 4.2 192.7 2.6C196.3 2 204.4 1.8 208.1 2.2C210.6 2.4 216.1 3.3 216.3 3.5C216.4 3.5 212.2 16 212.1 16.2C212 16.2 210.9 16.1 209.7 15.9C208.4 15.7 205.5 15.5 203.4 15.5C185.8 15 169.1 23.5 159 38.1C154.4 44.9 151.5 52.4 150.3 60.9C149.8 64.2 149.8 71.3 150.3 74.7C151.9 86.1 156.8 96.1 164.7 104.2C168.5 108.1 172.6 111.3 177 113.6C177.8 114.1 178.4 114.6 178.3 114.7C178.3 114.8 177.3 117.7 176.2 121C175 124.4 174
+127.2 173.9 127.2C173.8 127.2 172.7 126.7 171.5 126ZM198.8 106.8C197.6 106.7 196.5 106.5 196.4 106.5C196.4 106.4 197.2 103.7 198.3 100.5L200.3 94.6L202.9 94.5C215.5 94.1 225.8 85.5 228.5 73C229 70.6 229 65 228.5 62.7C227.8 59 226.4 55.7 224.5 52.8C223.2 51 219.7 47.3 218.2 46.2C217.6 45.9 217.2 45.5 217.2 45.4C217.2 45 221.2 33.7 221.3 33.7C221.7 33.5 225.6 36.3 227.7 38C233.5 43 238.1 50.2 240.1 57.7C243.6 71.3 239.8 85.6 229.9 95.5C221.7 103.6 210.5 107.7 198.8 106.8ZM180.7 100.4C173.9 95.9 169 89.9 165.9 82.5C161.8 72.4 162.2 60.6 167 50.7C172.6 39.1 183.3 31.2 196 29.1C198.5 28.7 203.3 28.5 205.6 28.8C206.6 28.9 207.5 29 207.5 29.1C207.6 29.1 204.5 38.7 203.7 40.6C203.6 40.9 203.1 41 200.9 41.1C194.1 41.4 188.2 44 183.3 48.9C179.5 52.7 177 57.3 175.9 62.8C175.4 65.1 175.4 70.2 175.9 72.7C177 78.6 180 83.8 184.4 87.7C185 88.3 185.8 88.9 186.2 89.2C186.5 89.4 186.8 89.7 186.8 89.8C186.8 90.1 183 101.1 182.8 101.5C182.7 101.7 182 101.3 180.7 100.4ZM199 80C192.5 78.3 188.5 71.7 189.9 65C190.6 61.5 193.2 58.1 196.5 56.5C198.4 55.5 199.9 55.2 202.2 55.2C205.9 55.2 208.6 56.3 211.1 58.9C212.9 60.7 213.9 62.5 214.5 64.8C215 66.7 214.8 70 214.1 72C212 78.1 205.3 81.6 199 80Z"/></svg>
+    <div class="eb">Market Research</div>
+    <h1>Washington by ZIP Code</h1>
+    <div class="who">Prepared for <b>Brad</b><br>Haley Insurance Agency<br>Research &middot; October 15, 2026</div>
+    <nav>
+      <a href="#s1"><span class="dot"></span>Statewide profile</a>
+      <a href="#s2"><span class="dot"></span>Household income</a>
+      <a href="#s3"><span class="dot"></span>Homeownership</a>
+      <a href="#s4"><span class="dot"></span>Within-county spread</a>
+      <a href="#s5"><span class="dot"></span>Prime-target ZIPs</a>
+      <a href="#s6"><span class="dot"></span>Household screens</a>
+      <a href="#s7"><span class="dot"></span>Your lead footprint</a>
+      <a href="#s8"><span class="dot"></span>Data &amp; files</a>
+    </nav>
+    <div class="foot">GOAL Performance Marketing<br>All conversion metrics based on Leads, not Clicks.</div>
+  </aside>
+
+  <main class="main">
+
+    <div class="exec">
+      <p>Demographic profile of all <b>597 populated Washington ZIP codes</b>: household income, homeownership, home values, age and vehicles, built from the U.S. Census Bureau&#39;s <b>ACS 2020&ndash;2024</b> five-year estimates (released December 2025), the most current ZIP-level data published. Section 07 lines the state up against the 578 GOAL Home leads delivered from January 1 to October 15, 2026. The companion spreadsheet carries every ZIP and every column; the wildfire and earthquake report covers the risk geography.</p>
+    </div>
+    <section class="block" id="s1">
+      <div class="bhead"><span class="ix">01</span><div><h2>Statewide profile</h2><p>ACS 2020&ndash;2024 five-year estimates</p></div></div>
+      <div class="kgrid">
+        <div class="kc"><div class="v">597</div><div class="k">Populated ZIP codes</div><div class="d">7.82M residents</div></div>
+        <div class="kc"><div class="v">3.06M</div><div class="k">Households</div><div class="d">3.31M total housing units</div></div>
+        <div class="kc"><div class="v">$97,242</div><div class="k">Median household income</div><div class="d">Household-weighted across ZIPs</div></div>
+        <div class="kc"><div class="v">63.8%</div><div class="k">Homeownership rate</div><div class="d">1.95M owner-occupied homes</div></div>
+        <div class="kc"><div class="v">$564,400</div><div class="k">Median home value</div><div class="d">Owner-occupied homes</div></div>
+        <div class="kc"><div class="v">62.5%</div><div class="k">Households with 2+ vehicles</div><div class="d">7.1% have no vehicle</div></div>
+      </div>
+    </section>
+
+    <section class="block" id="s2">
+      <div class="bhead"><span class="ix">02</span><div><h2>Household income by ZIP</h2><p>Median household income, all ZIPs</p></div></div>
+      <div class="splitm" style="margin-bottom:18px;">
+        <div class="mapwrap">
+          <svg viewBox="0 0 640 421" role="img" style="width:100%;height:auto;display:block;">
+<path d="M513.2,359.0L467.2,359.1L464.0,362.7L456.2,367.0L450.7,367.5L445.8,366.1L437.4,368.3L430.6,368.7L427.6,370.0L424.7,369.8L421.0,367.8L416.9,370.1L413.2,375.8L402.7,376.9L389.9,379.6L381.6,384.1L373.7,386.8L370.5,391.0L349.0,394.7L347.2,394.1L343.0,389.6L340.5,388.6L337.0,388.7L332.7,392.2L319.6,397.4L316.4,400.7L315.0,401.0L312.6,399.1L309.5,400.1L303.1,399.6L301.4,400.1L298.7,403.0L298.9,403.6L296.6,404.8L293.6,404.9L292.6,403.8L292.3,399.9L291.1,397.4L281.5,393.5L274.7,394.7L266.1,391.0L252.3,394.7L244.1,393.3L239.7,394.8L236.9,397.5L236.4,399.3L232.6,400.6L230.5,403.0L225.7,404.6L221.1,407.7L214.7,408.4L208.1,412.3L203.0,411.7L201.3,409.3L199.1,408.5L194.5,409.9L185.7,406.0L175.8,403.6L168.8,399.1L168.0,396.3L169.1,390.1L169.0,387.2L168.4,384.7L166.3,381.3L167.1,374.5L165.0,369.3L165.5,367.0L164.8,363.7L159.8,355.5L159.3,352.1L157.7,349.4L153.1,346.9L149.8,343.6L141.0,337.6L137.0,337.1L128.0,342.3L120.8,342.1L116.1,338.0L116.4,332.4L114.8,330.0L112.6,328.0L110.6,327.6L106.7,329.0L98.9,329.0L95.8,330.0L91.6,327.8L88.6,329.6L81.2,331.8L76.6,331.3L73.3,327.9L70.9,327.1L69.2,324.3L68.3,324.6L68.3,328.4L58.5,328.7L58.5,326.3L60.5,318.4L60.8,311.6L60.5,296.0L59.3,283.4L59.7,281.1L57.8,274.1L57.3,266.7L56.8,266.7L55.8,260.8L54.6,257.3L52.6,255.4L51.7,252.3L51.4,247.8L52.1,242.7L51.3,231.4L46.9,213.8L43.4,210.5L42.7,206.7L40.2,204.3L38.5,199.8L37.8,195.3L39.0,192.9L37.9,189.6L38.2,186.6L34.7,169.9L30.5,170.1L27.3,167.7L26.4,163.5L28.5,159.3L20.4,147.3L15.5,143.2L14.2,139.3L11.6,136.7L11.3,132.8L8.0,129.5L7.9,121.9L9.0,119.1L9.1,116.1L4.5,107.8L4.1,104.3L6.3,100.9L9.5,99.6L8.7,97.6L8.8,95.2L11.0,91.8L10.3,88.6L7.9,85.5L6.6,81.4L6.8,79.0L8.9,75.9L12.2,74.4L10.1,71.1L10.4,68.6L11.9,68.1L70.2,91.7L96.5,98.3L107.4,100.1L130.5,93.2L141.1,77.0L137.5,73.5L132.9,62.4L129.0,45.5L149.5,36.9L149.5,29.5L124.7,9.6L621.6,9.9L620.8,130.6L621.0,309.5L621.4,310.5L619.2,318.0L622.2,320.0L622.5,322.5L625.2,324.7L624.8,326.9L626.7,329.0L627.7,332.2L626.9,335.5L630.3,339.5L629.3,341.3L629.3,343.1L628.1,344.6L627.7,347.3L625.5,348.6L625.9,349.9L627.5,350.3L628.7,352.0L630.8,359.7L513.2,359.0Z" fill="#EFF2F7" fill-opacity="0.55" stroke="#C7D6E4" stroke-width="1"/>
+<g fill="#E3E8EF" fill-opacity="0.6" stroke="#fff" stroke-width="0.4"><circle cx="264" cy="286" r="1.7"/><circle cx="233" cy="192" r="1.3"/><circle cx="234" cy="179" r="1.3"/><circle cx="205" cy="166" r="1.3"/><circle cx="212" cy="128" r="1.3"/><circle cx="202" cy="87" r="1.3"/><circle cx="284" cy="75" r="1.3"/><circle cx="176" cy="86" r="1.3"/><circle cx="217" cy="271" r="1.3"/><circle cx="180" cy="161" r="1.3"/><circle cx="167" cy="205" r="1.3"/><circle cx="191" cy="212" r="1.3"/><circle cx="184" cy="229" r="1.3"/><circle cx="190" cy="227" r="1.3"/><circle cx="194" cy="226" r="1.3"/><circle cx="152" cy="234" r="1.3"/><circle cx="62" cy="221" r="1.3"/><circle cx="146" cy="180" r="1.3"/><circle cx="139" cy="256" r="1.3"/><circle cx="185" cy="250" r="1.3"/><circle cx="55" cy="215" r="1.3"/><circle cx="56" cy="219" r="1.3"/><circle cx="218" cy="352" r="1.3"/><circle cx="269" cy="382" r="1.3"/><circle cx="100" cy="325" r="1.3"/><circle cx="116" cy="322" r="1.3"/><circle cx="297" cy="375" r="1.3"/><circle cx="358" cy="157" r="1.3"/><circle cx="387" cy="151" r="1.3"/><circle cx="353" cy="187" r="1.3"/><circle cx="444" cy="191" r="1.3"/><circle cx="362" cy="309" r="1.3"/><circle cx="350" cy="301" r="1.3"/><circle cx="388" cy="261" r="1.3"/><circle cx="577" cy="177" r="1.3"/><circle cx="585" cy="177" r="1.3"/><circle cx="564" cy="140" r="1.3"/><circle cx="509" cy="16" r="1.3"/><circle cx="547" cy="41" r="1.3"/><circle cx="506" cy="200" r="1.3"/><circle cx="522" cy="15" r="1.3"/><circle cx="517" cy="197" r="1.3"/><circle cx="521" cy="25" r="1.3"/><circle cx="591" cy="155" r="1.3"/><circle cx="592" cy="165" r="1.3"/><circle cx="376" cy="367" r="1.3"/><circle cx="534" cy="343" r="1.3"/><circle cx="474" cy="354" r="1.3"/></g>
+<g fill="#C7DDF3" fill-opacity="0.9" stroke="#fff" stroke-width="0.4"><circle cx="607" cy="274" r="5.7"/><circle cx="360" cy="281" r="5.0"/><circle cx="85" cy="244" r="4.4"/><circle cx="590" cy="166" r="4.4"/><circle cx="60" cy="244" r="3.5"/><circle cx="78" cy="229" r="3.3"/><circle cx="590" cy="167" r="3.0"/><circle cx="531" cy="42" r="2.5"/><circle cx="447" cy="20" r="2.5"/><circle cx="190" cy="227" r="2.2"/><circle cx="425" cy="94" r="2.1"/><circle cx="224" cy="15" r="2.1"/><circle cx="402" cy="111" r="2.0"/><circle cx="492" cy="55" r="1.9"/><circle cx="126" cy="332" r="1.8"/><circle cx="70" cy="268" r="1.7"/><circle cx="162" cy="145" r="1.7"/><circle cx="149" cy="161" r="1.6"/><circle cx="243" cy="300" r="1.6"/><circle cx="413" cy="255" r="1.5"/><circle cx="81" cy="293" r="1.4"/><circle cx="418" cy="125" r="1.3"/><circle cx="68" cy="321" r="1.3"/><circle cx="148" cy="45" r="1.3"/><circle cx="35" cy="106" r="1.3"/><circle cx="22" cy="137" r="1.3"/><circle cx="22" cy="88" r="1.3"/><circle cx="35" cy="93" r="1.3"/><circle cx="197" cy="213" r="1.3"/><circle cx="72" cy="187" r="1.3"/><circle cx="78" cy="291" r="1.3"/><circle cx="195" cy="281" r="1.3"/><circle cx="171" cy="297" r="1.3"/><circle cx="76" cy="206" r="1.3"/><circle cx="74" cy="197" r="1.3"/><circle cx="145" cy="317" r="1.3"/><circle cx="59" cy="205" r="1.3"/><circle cx="286" cy="374" r="1.3"/><circle cx="310" cy="397" r="1.3"/><circle cx="398" cy="235" r="1.3"/><circle cx="406" cy="26" r="1.3"/><circle cx="402" cy="90" r="1.3"/><circle cx="465" cy="202" r="1.3"/><circle cx="394" cy="193" r="1.3"/><circle cx="337" cy="89" r="1.3"/><circle cx="330" cy="282" r="1.3"/><circle cx="380" cy="314" r="1.3"/><circle cx="323" cy="318" r="1.3"/><circle cx="558" cy="140" r="1.3"/><circle cx="555" cy="221" r="1.3"/><circle cx="612" cy="209" r="1.3"/><circle cx="616" cy="216" r="1.3"/><circle cx="604" cy="267" r="1.3"/><circle cx="472" cy="158" r="1.3"/><circle cx="539" cy="252" r="1.3"/><circle cx="562" cy="248" r="1.3"/><circle cx="617" cy="231" r="1.3"/><circle cx="531" cy="126" r="1.3"/><circle cx="536" cy="92" r="1.3"/><circle cx="520" cy="192" r="1.3"/><circle cx="537" cy="107" r="1.3"/><circle cx="514" cy="99" r="1.3"/><circle cx="599" cy="41" r="1.3"/><circle cx="491" cy="111" r="1.3"/><circle cx="556" cy="272" r="1.3"/><circle cx="587" cy="217" r="1.3"/><circle cx="540" cy="49" r="1.3"/><circle cx="604" cy="20" r="1.3"/><circle cx="469" cy="94" r="1.3"/><circle cx="560" cy="18" r="1.3"/><circle cx="592" cy="213" r="1.3"/><circle cx="573" cy="230" r="1.3"/><circle cx="596" cy="242" r="1.3"/><circle cx="453" cy="290" r="1.3"/><circle cx="442" cy="356" r="1.3"/><circle cx="359" cy="378" r="1.3"/><circle cx="603" cy="349" r="1.3"/></g>
+<g fill="#8FBEE9" fill-opacity="0.9" stroke="#fff" stroke-width="0.4"><circle cx="189" cy="38" r="7.0"/><circle cx="180" cy="401" r="6.8"/><circle cx="145" cy="334" r="6.7"/><circle cx="207" cy="166" r="6.6"/><circle cx="452" cy="334" r="6.6"/><circle cx="195" cy="33" r="6.6"/><circle cx="204" cy="207" r="6.4"/><circle cx="441" cy="225" r="6.3"/><circle cx="209" cy="138" r="6.2"/><circle cx="589" cy="162" r="6.2"/><circle cx="360" cy="192" r="6.2"/><circle cx="520" cy="349" r="6.1"/><circle cx="345" cy="290" r="6.1"/><circle cx="180" cy="89" r="6.1"/><circle cx="138" cy="214" r="6.0"/><circle cx="604" cy="170" r="6.0"/><circle cx="144" cy="125" r="5.8"/><circle cx="209" cy="197" r="5.7"/><circle cx="214" cy="127" r="5.7"/><circle cx="331" cy="287" r="5.6"/><circle cx="360" cy="244" r="5.6"/><circle cx="212" cy="207" r="5.6"/><circle cx="189" cy="223" r="5.5"/><circle cx="194" cy="225" r="5.4"/><circle cx="593" cy="162" r="5.3"/><circle cx="608" cy="163" r="5.2"/><circle cx="197" cy="218" r="5.2"/><circle cx="191" cy="218" r="5.1"/><circle cx="208" cy="191" r="5.1"/><circle cx="192" cy="214" r="5.0"/><circle cx="200" cy="79" r="5.0"/><circle cx="125" cy="124" r="4.9"/><circle cx="157" cy="273" r="4.9"/><circle cx="203" cy="173" r="4.8"/><circle cx="582" cy="167" r="4.8"/><circle cx="167" cy="341" r="4.7"/><circle cx="180" cy="174" r="4.5"/><circle cx="163" cy="122" r="4.5"/><circle cx="600" cy="165" r="4.4"/><circle cx="604" cy="315" r="4.4"/><circle cx="574" cy="195" r="4.3"/><circle cx="603" cy="156" r="4.2"/><circle cx="194" cy="220" r="4.2"/><circle cx="594" cy="166" r="4.2"/><circle cx="334" cy="266" r="4.0"/><circle cx="171" cy="396" r="3.9"/><circle cx="89" cy="122" r="3.8"/><circle cx="316" cy="295" r="3.7"/><circle cx="414" cy="301" r="3.7"/><circle cx="212" cy="188" r="3.7"/><circle cx="592" cy="154" r="3.7"/><circle cx="565" cy="49" r="3.6"/><circle cx="453" cy="263" r="3.5"/><circle cx="584" cy="132" r="3.4"/><circle cx="360" cy="124" r="3.4"/><circle cx="317" cy="214" r="3.4"/><circle cx="395" cy="328" r="3.3"/><circle cx="410" cy="342" r="3.2"/><circle cx="609" cy="107" r="3.2"/><circle cx="194" cy="213" r="3.2"/><circle cx="181" cy="232" r="3.2"/><circle cx="69" cy="291" r="3.2"/><circle cx="416" cy="203" r="3.1"/><circle cx="118" cy="235" r="3.1"/><circle cx="443" cy="82" r="3.0"/><circle cx="515" cy="354" r="2.8"/><circle cx="346" cy="306" r="2.8"/><circle cx="326" cy="374" r="2.8"/><circle cx="187" cy="214" r="2.7"/><circle cx="179" cy="177" r="2.7"/><circle cx="358" cy="332" r="2.7"/><circle cx="102" cy="219" r="2.7"/><circle cx="102" cy="284" r="2.6"/><circle cx="69" cy="314" r="2.6"/><circle cx="164" cy="261" r="2.5"/><circle cx="169" cy="211" r="2.5"/><circle cx="578" cy="168" r="2.5"/><circle cx="446" cy="47" r="2.5"/><circle cx="60" cy="153" r="2.4"/><circle cx="411" cy="274" r="2.4"/><circle cx="614" cy="160" r="2.4"/><circle cx="569" cy="92" r="2.3"/><circle cx="154" cy="301" r="2.3"/><circle cx="294" cy="269" r="2.3"/><circle cx="253" cy="64" r="2.2"/><circle cx="160" cy="69" r="2.2"/><circle cx="369" cy="308" r="2.2"/><circle cx="127" cy="188" r="2.2"/><circle cx="264" cy="138" r="2.2"/><circle cx="602" cy="136" r="2.2"/><circle cx="377" cy="134" r="2.1"/><circle cx="528" cy="164" r="2.1"/><circle cx="369" cy="58" r="2.1"/><circle cx="63" cy="255" r="2.1"/><circle cx="579" cy="114" r="2.1"/><circle cx="146" cy="11" r="2.1"/><circle cx="432" cy="194" r="2.0"/><circle cx="555" cy="328" r="2.0"/><circle cx="234" cy="34" r="2.0"/><circle cx="589" cy="259" r="2.0"/><circle cx="184" cy="137" r="2.0"/><circle cx="604" cy="123" r="2.0"/><circle cx="184" cy="116" r="1.9"/><circle cx="195" cy="306" r="1.9"/><circle cx="129" cy="238" r="1.9"/><circle cx="170" cy="123" r="1.9"/><circle cx="369" cy="83" r="1.8"/><circle cx="170" cy="308" r="1.8"/><circle cx="380" cy="157" r="1.8"/><circle cx="148" cy="192" r="1.8"/><circle cx="479" cy="281" r="1.8"/><circle cx="374" cy="320" r="1.8"/><circle cx="228" cy="385" r="1.8"/><circle cx="463" cy="244" r="1.7"/><circle cx="579" cy="310" r="1.7"/><circle cx="126" cy="258" r="1.6"/><circle cx="173" cy="158" r="1.6"/><circle cx="516" cy="229" r="1.6"/><circle cx="382" cy="344" r="1.6"/><circle cx="564" cy="109" r="1.5"/><circle cx="103" cy="264" r="1.5"/><circle cx="174" cy="225" r="1.5"/><circle cx="282" cy="101" r="1.5"/><circle cx="323" cy="279" r="1.5"/><circle cx="338" cy="194" r="1.5"/><circle cx="208" cy="292" r="1.5"/><circle cx="435" cy="164" r="1.4"/><circle cx="168" cy="131" r="1.4"/><circle cx="373" cy="207" r="1.4"/><circle cx="397" cy="164" r="1.3"/><circle cx="472" cy="125" r="1.3"/><circle cx="175" cy="45" r="1.3"/><circle cx="202" cy="175" r="1.3"/><circle cx="263" cy="157" r="1.3"/><circle cx="211" cy="73" r="1.3"/><circle cx="230" cy="65" r="1.3"/><circle cx="166" cy="51" r="1.3"/><circle cx="158" cy="56" r="1.3"/><circle cx="284" cy="33" r="1.3"/><circle cx="154" cy="60" r="1.3"/><circle cx="280" cy="167" r="1.3"/><circle cx="221" cy="293" r="1.3"/><circle cx="161" cy="265" r="1.3"/><circle cx="115" cy="207" r="1.3"/><circle cx="157" cy="292" r="1.3"/><circle cx="125" cy="295" r="1.3"/><circle cx="87" cy="192" r="1.3"/><circle cx="112" cy="243" r="1.3"/><circle cx="189" cy="295" r="1.3"/><circle cx="150" cy="312" r="1.3"/><circle cx="196" cy="354" r="1.3"/><circle cx="258" cy="385" r="1.3"/><circle cx="297" cy="401" r="1.3"/><circle cx="287" cy="362" r="1.3"/><circle cx="74" cy="319" r="1.3"/><circle cx="300" cy="377" r="1.3"/><circle cx="292" cy="389" r="1.3"/><circle cx="92" cy="313" r="1.3"/><circle cx="187" cy="322" r="1.3"/><circle cx="266" cy="362" r="1.3"/><circle cx="401" cy="57" r="1.3"/><circle cx="425" cy="139" r="1.3"/><circle cx="380" cy="113" r="1.3"/><circle cx="389" cy="122" r="1.3"/><circle cx="434" cy="62" r="1.3"/><circle cx="384" cy="196" r="1.3"/><circle cx="456" cy="188" r="1.3"/><circle cx="337" cy="312" r="1.3"/><circle cx="354" cy="245" r="1.3"/><circle cx="311" cy="221" r="1.3"/><circle cx="573" cy="171" r="1.3"/><circle cx="559" cy="160" r="1.3"/><circle cx="542" cy="205" r="1.3"/><circle cx="606" cy="203" r="1.3"/><circle cx="545" cy="137" r="1.3"/><circle cx="549" cy="89" r="1.3"/><circle cx="578" cy="125" r="1.3"/><circle cx="506" cy="158" r="1.3"/><circle cx="495" cy="22" r="1.3"/><circle cx="470" cy="126" r="1.3"/><circle cx="609" cy="243" r="1.3"/><circle cx="458" cy="125" r="1.3"/><circle cx="459" cy="166" r="1.3"/><circle cx="511" cy="145" r="1.3"/><circle cx="497" cy="32" r="1.3"/><circle cx="593" cy="27" r="1.3"/><circle cx="605" cy="227" r="1.3"/><circle cx="486" cy="204" r="1.3"/><circle cx="536" cy="78" r="1.3"/><circle cx="556" cy="122" r="1.3"/><circle cx="616" cy="302" r="1.3"/><circle cx="600" cy="90" r="1.3"/><circle cx="489" cy="157" r="1.3"/><circle cx="396" cy="258" r="1.3"/><circle cx="494" cy="254" r="1.3"/><circle cx="510" cy="314" r="1.3"/><circle cx="533" cy="297" r="1.3"/><circle cx="521" cy="267" r="1.3"/><circle cx="612" cy="337" r="1.3"/></g>
+<g fill="#4D9BE0" fill-opacity="0.9" stroke="#fff" stroke-width="0.4"><circle cx="206" cy="172" r="7.0"/><circle cx="202" cy="157" r="7.0"/><circle cx="191" cy="397" r="7.0"/><circle cx="588" cy="152" r="7.0"/><circle cx="471" cy="314" r="7.0"/><circle cx="214" cy="138" r="6.8"/><circle cx="205" cy="159" r="6.8"/><circle cx="160" cy="245" r="6.5"/><circle cx="218" cy="119" r="6.4"/><circle cx="201" cy="206" r="6.2"/><circle cx="166" cy="240" r="6.2"/><circle cx="233" cy="102" r="6.2"/><circle cx="208" cy="142" r="6.0"/><circle cx="198" cy="236" r="6.0"/><circle cx="207" cy="148" r="6.0"/><circle cx="206" cy="174" r="5.9"/><circle cx="443" cy="331" r="5.7"/><circle cx="148" cy="233" r="5.7"/><circle cx="169" cy="177" r="5.6"/><circle cx="183" cy="180" r="5.6"/><circle cx="598" cy="174" r="5.6"/><circle cx="204" cy="197" r="5.6"/><circle cx="188" cy="402" r="5.6"/><circle cx="210" cy="133" r="5.5"/><circle cx="184" cy="395" r="5.5"/><circle cx="189" cy="405" r="5.5"/><circle cx="214" cy="195" r="5.5"/><circle cx="197" cy="45" r="5.5"/><circle cx="214" cy="200" r="5.3"/><circle cx="147" cy="248" r="5.2"/><circle cx="205" cy="186" r="5.2"/><circle cx="185" cy="224" r="5.2"/><circle cx="374" cy="185" r="5.1"/><circle cx="197" cy="226" r="5.1"/><circle cx="187" cy="216" r="5.1"/><circle cx="208" cy="207" r="5.1"/><circle cx="176" cy="65" r="5.1"/><circle cx="167" cy="231" r="5.0"/><circle cx="210" cy="116" r="5.0"/><circle cx="177" cy="396" r="5.0"/><circle cx="459" cy="352" r="4.9"/><circle cx="207" cy="145" r="4.9"/><circle cx="203" cy="226" r="4.8"/><circle cx="220" cy="62" r="4.8"/><circle cx="179" cy="170" r="4.8"/><circle cx="201" cy="185" r="4.8"/><circle cx="442" cy="321" r="4.8"/><circle cx="189" cy="212" r="4.8"/><circle cx="180" cy="26" r="4.7"/><circle cx="208" cy="219" r="4.7"/><circle cx="147" cy="285" r="4.7"/><circle cx="205" cy="100" r="4.6"/><circle cx="190" cy="260" r="4.6"/><circle cx="204" cy="219" r="4.6"/><circle cx="205" cy="150" r="4.6"/><circle cx="210" cy="185" r="4.5"/><circle cx="184" cy="403" r="4.5"/><circle cx="213" cy="191" r="4.5"/><circle cx="592" cy="169" r="4.5"/><circle cx="173" cy="15" r="4.5"/><circle cx="204" cy="180" r="4.4"/><circle cx="160" cy="231" r="4.3"/><circle cx="192" cy="105" r="4.3"/><circle cx="193" cy="16" r="4.2"/><circle cx="180" cy="391" r="4.2"/><circle cx="613" cy="170" r="4.1"/><circle cx="218" cy="84" r="4.0"/><circle cx="201" cy="68" r="3.9"/><circle cx="177" cy="399" r="3.8"/><circle cx="184" cy="219" r="3.7"/><circle cx="143" cy="62" r="3.5"/><circle cx="609" cy="168" r="3.5"/><circle cx="177" cy="365" r="3.5"/><circle cx="320" cy="151" r="3.5"/><circle cx="400" cy="223" r="3.4"/><circle cx="200" cy="228" r="3.4"/><circle cx="158" cy="192" r="3.3"/><circle cx="141" cy="267" r="3.3"/><circle cx="193" cy="212" r="3.2"/><circle cx="211" cy="218" r="3.2"/><circle cx="190" cy="244" r="3.1"/><circle cx="201" cy="215" r="3.1"/><circle cx="194" cy="217" r="3.1"/><circle cx="203" cy="191" r="3.0"/><circle cx="252" cy="119" r="2.9"/><circle cx="177" cy="104" r="2.9"/><circle cx="216" cy="259" r="2.9"/><circle cx="568" cy="173" r="2.8"/><circle cx="425" cy="321" r="2.8"/><circle cx="158" cy="323" r="2.8"/><circle cx="197" cy="132" r="2.7"/><circle cx="609" cy="144" r="2.7"/><circle cx="575" cy="149" r="2.7"/><circle cx="181" cy="373" r="2.7"/><circle cx="271" cy="381" r="2.6"/><circle cx="204" cy="21" r="2.6"/><circle cx="194" cy="122" r="2.6"/><circle cx="204" cy="213" r="2.6"/><circle cx="186" cy="125" r="2.6"/><circle cx="174" cy="138" r="2.5"/><circle cx="349" cy="181" r="2.5"/><circle cx="248" cy="144" r="2.5"/><circle cx="177" cy="220" r="2.4"/><circle cx="375" cy="297" r="2.4"/><circle cx="157" cy="49" r="2.4"/><circle cx="189" cy="78" r="2.2"/><circle cx="199" cy="219" r="2.2"/><circle cx="203" cy="375" r="2.1"/><circle cx="163" cy="200" r="2.1"/><circle cx="157" cy="205" r="2.1"/><circle cx="179" cy="285" r="2.1"/><circle cx="178" cy="261" r="1.9"/><circle cx="196" cy="60" r="1.9"/><circle cx="233" cy="393" r="1.8"/><circle cx="478" cy="337" r="1.7"/><circle cx="185" cy="157" r="1.7"/><circle cx="600" cy="67" r="1.6"/><circle cx="212" cy="13" r="1.6"/><circle cx="195" cy="367" r="1.5"/><circle cx="350" cy="142" r="1.5"/><circle cx="534" cy="332" r="1.4"/><circle cx="168" cy="321" r="1.4"/><circle cx="280" cy="190" r="1.3"/><circle cx="214" cy="46" r="1.3"/><circle cx="165" cy="61" r="1.3"/><circle cx="275" cy="146" r="1.3"/><circle cx="204" cy="18" r="1.3"/><circle cx="53" cy="123" r="1.3"/><circle cx="188" cy="155" r="1.3"/><circle cx="226" cy="279" r="1.3"/><circle cx="61" cy="231" r="1.3"/><circle cx="138" cy="304" r="1.3"/><circle cx="129" cy="285" r="1.3"/><circle cx="180" cy="299" r="1.3"/><circle cx="310" cy="388" r="1.3"/><circle cx="79" cy="326" r="1.3"/><circle cx="107" cy="312" r="1.3"/><circle cx="232" cy="401" r="1.3"/><circle cx="68" cy="293" r="1.3"/><circle cx="262" cy="390" r="1.3"/><circle cx="369" cy="102" r="1.3"/><circle cx="473" cy="32" r="1.3"/><circle cx="286" cy="209" r="1.3"/><circle cx="308" cy="217" r="1.3"/><circle cx="550" cy="184" r="1.3"/><circle cx="609" cy="198" r="1.3"/><circle cx="615" cy="187" r="1.3"/><circle cx="596" cy="194" r="1.3"/><circle cx="609" cy="291" r="1.3"/><circle cx="463" cy="138" r="1.3"/><circle cx="549" cy="281" r="1.3"/><circle cx="614" cy="255" r="1.3"/><circle cx="533" cy="280" r="1.3"/><circle cx="507" cy="283" r="1.3"/><circle cx="414" cy="367" r="1.3"/><circle cx="492" cy="349" r="1.3"/></g>
+<g fill="#0F6FCB" fill-opacity="0.9" stroke="#fff" stroke-width="0.4"><circle cx="213" cy="145" r="7.0"/><circle cx="202" cy="164" r="7.0"/><circle cx="202" cy="169" r="7.0"/><circle cx="212" cy="159" r="6.9"/><circle cx="215" cy="222" r="6.6"/><circle cx="208" cy="180" r="6.5"/><circle cx="223" cy="122" r="6.2"/><circle cx="204" cy="169" r="6.2"/><circle cx="220" cy="200" r="6.0"/><circle cx="208" cy="228" r="6.0"/><circle cx="219" cy="209" r="6.0"/><circle cx="199" cy="165" r="5.9"/><circle cx="219" cy="191" r="5.8"/><circle cx="203" cy="145" r="5.7"/><circle cx="200" cy="168" r="5.7"/><circle cx="230" cy="132" r="5.6"/><circle cx="214" cy="183" r="5.6"/><circle cx="198" cy="176" r="5.6"/><circle cx="205" cy="155" r="5.6"/><circle cx="219" cy="185" r="5.6"/><circle cx="171" cy="244" r="5.5"/><circle cx="180" cy="155" r="5.4"/><circle cx="189" cy="382" r="5.3"/><circle cx="203" cy="172" r="5.3"/><circle cx="176" cy="189" r="5.2"/><circle cx="199" cy="401" r="5.2"/><circle cx="213" cy="155" r="5.1"/><circle cx="218" cy="171" r="5.1"/><circle cx="201" cy="179" r="5.0"/><circle cx="175" cy="392" r="4.9"/><circle cx="180" cy="208" r="4.9"/><circle cx="207" cy="240" r="4.9"/><circle cx="200" cy="179" r="4.8"/><circle cx="188" cy="209" r="4.7"/><circle cx="204" cy="231" r="4.7"/><circle cx="238" cy="143" r="4.6"/><circle cx="174" cy="382" r="4.5"/><circle cx="201" cy="190" r="4.5"/><circle cx="209" cy="155" r="4.5"/><circle cx="172" cy="165" r="4.5"/><circle cx="254" cy="223" r="4.5"/><circle cx="200" cy="149" r="4.4"/><circle cx="209" cy="404" r="4.4"/><circle cx="205" cy="136" r="4.3"/><circle cx="198" cy="180" r="4.2"/><circle cx="198" cy="209" r="4.1"/><circle cx="181" cy="200" r="4.0"/><circle cx="445" cy="339" r="3.9"/><circle cx="436" cy="322" r="3.7"/><circle cx="224" cy="225" r="3.6"/><circle cx="192" cy="195" r="3.4"/><circle cx="618" cy="168" r="3.4"/><circle cx="217" cy="239" r="3.3"/><circle cx="172" cy="199" r="3.1"/><circle cx="187" cy="147" r="3.0"/><circle cx="177" cy="231" r="2.9"/><circle cx="193" cy="391" r="2.8"/><circle cx="595" cy="144" r="2.8"/><circle cx="185" cy="346" r="2.6"/><circle cx="229" cy="206" r="2.4"/><circle cx="210" cy="212" r="2.2"/><circle cx="617" cy="151" r="2.2"/><circle cx="158" cy="175" r="2.1"/><circle cx="184" cy="193" r="2.0"/><circle cx="180" cy="16" r="1.7"/><circle cx="238" cy="203" r="1.6"/><circle cx="144" cy="204" r="1.5"/><circle cx="149" cy="55" r="1.3"/><circle cx="224" cy="65" r="1.3"/><circle cx="250" cy="258" r="1.3"/><circle cx="229" cy="245" r="1.3"/><circle cx="174" cy="120" r="1.3"/><circle cx="228" cy="230" r="1.3"/><circle cx="71" cy="277" r="1.3"/><circle cx="343" cy="178" r="1.3"/><circle cx="348" cy="36" r="1.3"/><circle cx="327" cy="235" r="1.3"/><circle cx="613" cy="177" r="1.3"/><circle cx="603" cy="182" r="1.3"/><circle cx="592" cy="232" r="1.3"/><circle cx="464" cy="302" r="1.3"/></g>
+<g fill="#0A3E77" fill-opacity="0.9" stroke="#fff" stroke-width="0.4"><circle cx="220" cy="163" r="7.0"/><circle cx="207" cy="163" r="7.0"/><circle cx="213" cy="171" r="6.6"/><circle cx="214" cy="164" r="6.2"/><circle cx="201" cy="171" r="5.9"/><circle cx="199" cy="163" r="5.7"/><circle cx="217" cy="178" r="5.5"/><circle cx="233" cy="194" r="5.2"/><circle cx="213" cy="150" r="5.1"/><circle cx="228" cy="178" r="5.1"/><circle cx="229" cy="184" r="5.0"/><circle cx="206" cy="169" r="4.9"/><circle cx="187" cy="168" r="4.7"/><circle cx="197" cy="167" r="4.7"/><circle cx="211" cy="177" r="4.7"/><circle cx="226" cy="170" r="4.6"/><circle cx="220" cy="172" r="4.6"/><circle cx="219" cy="154" r="4.5"/><circle cx="221" cy="145" r="4.5"/><circle cx="216" cy="171" r="4.4"/><circle cx="228" cy="165" r="4.2"/><circle cx="226" cy="174" r="4.2"/><circle cx="200" cy="156" r="4.1"/><circle cx="246" cy="174" r="3.4"/><circle cx="256" cy="186" r="3.4"/><circle cx="225" cy="155" r="3.1"/><circle cx="234" cy="156" r="3.0"/><circle cx="242" cy="162" r="2.5"/><circle cx="237" cy="176" r="1.9"/><circle cx="180" cy="214" r="1.8"/><circle cx="210" cy="169" r="1.5"/><circle cx="303" cy="197" r="1.5"/><circle cx="168" cy="220" r="1.3"/><circle cx="203" cy="172" r="1.3"/><circle cx="179" cy="177" r="1.3"/><circle cx="222" cy="227" r="1.3"/></g>
+</svg>
+          <div class="maplegend">
+            <span class="li"><span class="sw" style="background:#C7DDF3"></span>Under $60k</span>
+            <span class="li"><span class="sw" style="background:#8FBEE9"></span>$60&ndash;85k</span>
+            <span class="li"><span class="sw" style="background:#4D9BE0"></span>$85&ndash;110k</span>
+            <span class="li"><span class="sw" style="background:#0F6FCB"></span>$110&ndash;150k</span>
+            <span class="li"><span class="sw" style="background:#0A3E77"></span>$150k+</span>
+          </div>
+          <div class="fnote">Each point is one ZIP at its geographic center; point size reflects housing units. 549 ZIPs carry a published median; small ZIPs without one are shown in gray.</div>
+        </div>
+        <div class="panel">
+          <div class="pt">Income distribution across ZIPs</div>
+          <ul class="cfg">
+            <li><span class="ck">10th pctile ZIP</span><span class="cv"><b>$56,233</b></span></li>
+            <li><span class="ck">Median ZIP</span><span class="cv"><b>$84,646</b></span></li>
+            <li><span class="ck">90th pctile ZIP</span><span class="cv"><b>$131,906</b></span></li>
+            <li><span class="ck">$150k+ ZIPs</span><span class="cv"><b>36</b> ZIP codes, 28 of them in Seattle &amp; King County</span></li>
+            <li><span class="ck">Top-coded</span><span class="cv"><b>3</b> ZIPs at the Census cap of &ldquo;$250,000 or more&rdquo;</span></li>
+            <li><span class="ck">Coverage</span><span class="cv">549 of 597 ZIPs publish a median; the rest are below the Census reporting threshold</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fpanel">
+        <div class="pt" style="font-size:13px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin-bottom:18px;">Household-weighted income by region</div>
+        <div class="fstep"><div class="lab">Seattle &amp; King County<small>945,813 households</small></div><div class="fbar"><i style="background:#057BE5" data-w="100">$131k</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Puget Sound North<small>506,108 households</small></div><div class="fbar"><i style="background:#057BE5" data-w="79">$104k</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">South Sound<small>600,172 households</small></div><div class="fbar"><i style="background:#057BE5" data-w="76">$100k</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Southwest Washington<small>290,192 households</small></div><div class="fbar"><i style="background:#9cc4ec" data-w="70" class="dk">$92k</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Tri-Cities &amp; Southeast<small>168,563 households</small></div><div class="fbar"><i style="background:#9cc4ec" data-w="62" class="dk">$81k</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Spokane &amp; Northeast<small>251,635 households</small></div><div class="fbar"><i style="background:#9cc4ec" data-w="60" class="dk">$79k</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Central Washington<small>208,424 households</small></div><div class="fbar"><i style="background:#9cc4ec" data-w="56" class="dk">$74k</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Olympic Peninsula &amp; Coast<small>93,907 households</small></div><div class="fbar"><i style="background:#9cc4ec" data-w="53" class="dk">$69k</i></div><div class="pct"></div></div>
+        <div class="fnote">Household-weighted average of ZIP median incomes. Statewide household-weighted median: <b>$97,242</b>. King County, your largest lead county, averages <b>$131k</b> across its ZIPs, the highest of the 29 Washington counties with 10,000+ households.</div>
+      </div>
+    </section>
+
+    <section class="block" id="s3">
+      <div class="bhead"><span class="ix">03</span><div><h2>Homeownership</h2><p>Two measures per ZIP</p></div></div>
+      <div class="split" style="margin-bottom:18px;">
+        <div class="panel">
+          <div class="pt">The two ownership columns</div>
+          <ul class="cfg">
+            <li><span class="ck">Rate &middot; 63.8%</span><span class="cv"><b>Homeownership rate</b>: owner-occupied homes &divide; occupied homes. The standard tenure measure.</span></li>
+            <li><span class="ck">All homes &middot; 59.1%</span><span class="cv"><b>% of all homes owner-occupied</b>: owner-occupied homes &divide; all housing units, including vacant, seasonal and rented-out stock.</span></li>
+            <li><span class="ck">Seattle</span><span class="cv">Seattle&#39;s 35 ZIPs with the 981 prefix: <b>46.9%</b> of households own; 43.5% of all units owner-occupied</span></li>
+            <li><span class="ck">Second homes</span><span class="cv">Whatcom County <b>98281</b>: 86.3% of resident households own; <b>30.5%</b> of all units owner-occupied; 64.7% of units vacant, 60.0% held for seasonal or recreational use</span></li>
+            <li><span class="ck">Also seasonal</span><span class="cv">Mason County <b>98548</b>: vacancy 52.7%, 47.6% seasonal</span></li>
+          </ul>
+        </div>
+        <div class="fpanel">
+          <div class="pt" style="font-size:13px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin-bottom:18px;">Homeownership rate by region</div>
+          <div class="fstep"><div class="lab">Olympic Peninsula &amp; Coast</div><div class="fbar"><i style="background:#0fae8f" data-w="100">75.4%</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Southwest Washington</div><div class="fbar"><i style="background:#0fae8f" data-w="91">68.4%</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Puget Sound North</div><div class="fbar"><i style="background:#0fae8f" data-w="90">68.1%</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">South Sound</div><div class="fbar"><i style="background:#0fae8f" data-w="89">67.0%</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Spokane &amp; Northeast</div><div class="fbar"><i style="background:#0fae8f" data-w="88">66.5%</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Tri-Cities &amp; Southeast</div><div class="fbar"><i style="background:#0fae8f" data-w="87">65.8%</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Central Washington</div><div class="fbar"><i style="background:#0fae8f" data-w="86">64.7%</i></div><div class="pct"></div></div>
+<div class="fstep"><div class="lab">Seattle &amp; King County</div><div class="fbar"><i style="background:#0fae8f" data-w="74">55.6%</i></div><div class="pct"></div></div>
+          <div class="fnote">Owner-occupied homes &divide; households, by region. Statewide: <b>63.8%</b>. Seattle &amp; King County has the lowest regional rate at 55.6%, pulled down by renter-heavy Seattle (46.9% across its 981 ZIPs); King County outside those ZIPs sits at <b>63.8%</b>.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="s4">
+      <div class="bhead"><span class="ix">04</span><div><h2>Within-county spread</h2><p>ZIP-level range of median household income, ZIPs with 1,000+ households</p></div></div>
+      <div class="panel">
+        <table class="mtable">
+          <thead><tr><th>County</th><th class="r">Lowest ZIP</th><th class="r">Median ZIP</th><th class="r">Highest ZIP</th><th class="r">ZIPs</th></tr></thead>
+          <tbody>
+            <tr><td class="nm">King County</td><td class="r">$61,460<div class="sub">98104</div></td><td class="r">$131,132</td><td class="r">$250,001+<div class="sub">98075</div></td><td class="r">76</td></tr>
+<tr><td class="nm">Pierce County</td><td class="r">$50,509<div class="sub">98439</div></td><td class="r">$100,851</td><td class="r">$172,292<div class="sub">98333</div></td><td class="r">43</td></tr>
+<tr><td class="nm">Snohomish County</td><td class="r">$68,513<div class="sub">98204</div></td><td class="r">$107,328</td><td class="r">$183,786<div class="sub">98021</div></td><td class="r">24</td></tr>
+<tr><td class="nm">Spokane County</td><td class="r">$41,171<div class="sub">99201</div></td><td class="r">$80,752</td><td class="r">$125,530<div class="sub">99005</div></td><td class="r">28</td></tr>
+<tr><td class="nm">Clark County</td><td class="r">$67,344<div class="sub">98660</div></td><td class="r">$99,877</td><td class="r">$130,972<div class="sub">98685</div></td><td class="r">17</td></tr>
+<tr><td class="nm">Thurston County</td><td class="r">$83,855<div class="sub">98589</div></td><td class="r">$97,198</td><td class="r">$113,053<div class="sub">98513</div></td><td class="r">11</td></tr>
+<tr><td class="nm">Kitsap County</td><td class="r">$68,561<div class="sub">98337</div></td><td class="r">$108,757</td><td class="r">$172,188<div class="sub">98110</div></td><td class="r">15</td></tr>
+<tr><td class="nm">Whatcom County</td><td class="r">$51,361<div class="sub">98266</div></td><td class="r">$88,724</td><td class="r">$110,116<div class="sub">98240</div></td><td class="r">11</td></tr>
+<tr><td class="nm">Benton County</td><td class="r">$62,527<div class="sub">99336</div></td><td class="r">$91,933</td><td class="r">$121,845<div class="sub">99353</div></td><td class="r">9</td></tr>
+<tr><td class="nm">Yakima County</td><td class="r">$57,392<div class="sub">98901</div></td><td class="r">$73,432</td><td class="r">$99,280<div class="sub">98936</div></td><td class="r">14</td></tr>
+          </tbody>
+        </table>
+        <div class="fnote">The 10 largest counties by households with five or more such ZIPs. Income varies by roughly 1.3 to 4.1 times between a county&#39;s lowest- and highest-income ZIP. Campaign geography is set at the ZIP level, not the city or county level.</div>
+      </div>
+    </section>
+
+    <section class="block" id="s5">
+      <div class="bhead"><span class="ix">05</span><div><h2>Prime-target ZIPs</h2><p>Income $100k+ &middot; ownership 60%+ &middot; Low, Moderate or High wildfire and earthquake tier &middot; 3,000+ households</p></div></div>
+      <div class="kgrid" style="margin-bottom:18px;">
+        <div class="kc"><div class="v">88</div><div class="k">ZIP codes meet all four screens</div><div class="d">Of 597 statewide</div></div>
+        <div class="kc"><div class="v">0.94M</div><div class="k">Households in those ZIPs</div><div class="d">30.5% of all WA households</div></div>
+        <div class="kc"><div class="v">57</div><div class="k">Prime ZIPs in Seattle, Tacoma &amp; South Sound</div><div class="d">597,436 households in King, Pierce, Thurston and Kitsap counties</div></div>
+      </div>
+      <div class="panel">
+        <div class="pt">Largest prime-target ZIPs &middot; the 12 largest in King, Pierce, Thurston and Kitsap counties, then the rest of the state</div>
+        <table class="mtable">
+          <thead><tr><th>ZIP</th><th>County</th><th class="r">Med. income</th><th class="r">Own rate</th><th>Wildfire &amp; quake</th><th class="r">Households</th><th class="r">Your Home leads</th></tr></thead>
+          <tbody>
+            <tr><td class="nm">98391</td><td>Pierce County</td><td class="r">$135,037</td><td class="r">85.7%</td><td><span class="tag green">Low</span></td><td class="r">20,500</td><td class="r">6</td></tr>
+<tr><td class="nm">98023</td><td>King County</td><td class="r">$104,893</td><td class="r">65.6%</td><td><span class="tag gold">Moderate</span></td><td class="r">17,752</td><td class="r">7</td></tr>
+<tr><td class="nm">98033</td><td>King County</td><td class="r">$182,500</td><td class="r">63.2%</td><td><span class="tag amber">High</span></td><td class="r">17,400</td><td class="r">0</td></tr>
+<tr><td class="nm">98042</td><td>King County</td><td class="r">$127,552</td><td class="r">82.3%</td><td><span class="tag green">Low</span></td><td class="r">17,144</td><td class="r">6</td></tr>
+<tr><td class="nm">98374</td><td>Pierce County</td><td class="r">$112,662</td><td class="r">70.5%</td><td><span class="tag green">Low</span></td><td class="r">16,799</td><td class="r">7</td></tr>
+<tr><td class="nm">98387</td><td>Pierce County</td><td class="r">$106,872</td><td class="r">77.4%</td><td><span class="tag green">Low</span></td><td class="r">16,746</td><td class="r">9</td></tr>
+<tr><td class="nm">98092</td><td>King County</td><td class="r">$122,300</td><td class="r">74.3%</td><td><span class="tag gold">Moderate</span></td><td class="r">16,618</td><td class="r">2</td></tr>
+<tr><td class="nm">98058</td><td>King County</td><td class="r">$115,201</td><td class="r">72.5%</td><td><span class="tag gold">Moderate</span></td><td class="r">15,516</td><td class="r">4</td></tr>
+<tr><td class="nm">98117</td><td>King County</td><td class="r">$182,984</td><td class="r">72.6%</td><td><span class="tag gold">Moderate</span></td><td class="r">14,983</td><td class="r">1</td></tr>
+<tr><td class="nm">98059</td><td>King County</td><td class="r">$138,654</td><td class="r">76.6%</td><td><span class="tag gold">Moderate</span></td><td class="r">14,520</td><td class="r">1</td></tr>
+<tr><td class="nm">98155</td><td>King County</td><td class="r">$131,540</td><td class="r">70.2%</td><td><span class="tag amber">High</span></td><td class="r">14,344</td><td class="r">0</td></tr>
+<tr><td class="nm">98006</td><td>King County</td><td class="r">$198,150</td><td class="r">79.8%</td><td><span class="tag gold">Moderate</span></td><td class="r">14,084</td><td class="r">4</td></tr>
+<tr><td class="nm">98012</td><td>Snohomish County</td><td class="r">$146,144</td><td class="r">66.4%</td><td><span class="tag green">Low</span></td><td class="r">27,903</td><td class="r">3</td></tr>
+<tr><td class="nm">98208</td><td>Snohomish County</td><td class="r">$103,705</td><td class="r">69.5%</td><td><span class="tag green">Low</span></td><td class="r">21,848</td><td class="r">3</td></tr>
+<tr><td class="nm">98270</td><td>Snohomish County</td><td class="r">$108,147</td><td class="r">70.6%</td><td><span class="tag green">Low</span></td><td class="r">19,462</td><td class="r">2</td></tr>
+<tr><td class="nm">98258</td><td>Snohomish County</td><td class="r">$123,898</td><td class="r">78.5%</td><td><span class="tag green">Low</span></td><td class="r">18,181</td><td class="r">0</td></tr>
+<tr><td class="nm">98026</td><td>Snohomish County</td><td class="r">$133,638</td><td class="r">74.0%</td><td><span class="tag gold">Moderate</span></td><td class="r">15,500</td><td class="r">3</td></tr>
+<tr><td class="nm">99352</td><td>Benton County</td><td class="r">$100,108</td><td class="r">67.8%</td><td><span class="tag amber">High</span></td><td class="r">14,795</td><td class="r">5</td></tr>
+<tr><td class="nm">98290</td><td>Snohomish County</td><td class="r">$132,973</td><td class="r">80.7%</td><td><span class="tag gold">Moderate</span></td><td class="r">14,424</td><td class="r">2</td></tr>
+<tr><td class="nm">98203</td><td>Snohomish County</td><td class="r">$107,376</td><td class="r">67.7%</td><td><span class="tag gold">Moderate</span></td><td class="r">13,752</td><td class="r">4</td></tr>
+<tr><td class="nm">98604</td><td>Clark County</td><td class="r">$112,448</td><td class="r">82.4%</td><td><span class="tag green">Low</span></td><td class="r">13,396</td><td class="r">0</td></tr>
+<tr><td class="nm">98021</td><td>Snohomish County</td><td class="r">$183,786</td><td class="r">81.1%</td><td><span class="tag gold">Moderate</span></td><td class="r">12,378</td><td class="r">0</td></tr>
+<tr><td class="nm">98607</td><td>Clark County</td><td class="r">$128,318</td><td class="r">78.7%</td><td><span class="tag green">Low</span></td><td class="r">12,262</td><td class="r">1</td></tr>
+<tr><td class="nm">98685</td><td>Clark County</td><td class="r">$130,972</td><td class="r">84.8%</td><td><span class="tag green">Low</span></td><td class="r">11,721</td><td class="r">4</td></tr>
+          </tbody>
+        </table>
+        <div class="fnote">Extreme-tier ZIPs are left out of this list because they need an appetite check first (see the companion risk report). Prime ZIPs produced <b>178</b> of your 578 Home leads (30.8%). The full 88-ZIP list is filterable in the spreadsheet on the same four columns.</div>
+      </div>
+    </section>
+
+    <section class="block" id="s6">
+      <div class="bhead"><span class="ix">06</span><div><h2>Household screens</h2><p>ZIPs whose household profile differs from their headline population</p></div></div>
+      <div class="split" style="margin-bottom:18px;">
+        <div class="panel">
+          <div class="pt">Senior concentration</div>
+          <ul class="cfg">
+            <li><span class="ck">Flagged ZIPs</span><span class="cv"><b>45</b> with householders 65+ at 50% or more of occupied homes (300+ households)</span></li>
+            <li><span class="ck">Where</span><span class="cv">Puget Sound North 12, Olympic Peninsula &amp; Coast 11, Spokane &amp; Northeast 9, Southwest Washington 6, South Sound 5, Central Washington 2; none in Seattle &amp; King County</span></li>
+            <li><span class="ck">Why it matters</span><span class="cv">Owners, often mortgage-free, with fewer drivers per household: strong Home, lighter Auto</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <div class="pt">Urban renter cores</div>
+          <ul class="cfg">
+            <li><span class="ck">Flagged ZIPs</span><span class="cv"><b>9</b> with homeownership under 30% and density above 3,000 per sq mi</span></li>
+            <li><span class="ck">Households</span><span class="cv"><b>103,587</b> across those ZIPs</span></li>
+            <li><span class="ck">Location</span><span class="cv">Seattle &amp; King County 7, South Sound 2 (98101, 98102, 98104, 98109, 98121, 98122, 98195, 98314, 98402)</span></li>
+            <li><span class="ck">No vehicle</span><span class="cv"><b>35.3%</b> of households, vs. 7.1% statewide</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="pt">Most senior-concentrated ZIPs &middot; 300+ households</div>
+        <table class="mtable">
+          <thead><tr><th>ZIP</th><th>County</th><th class="r">Med. age</th><th class="r">HH 65+</th><th class="r">Own rate</th><th class="r">Households</th></tr></thead>
+          <tbody>
+            <tr><td class="nm">98644</td><td>Pacific County</td><td class="r">72.3</td><td class="r">82.4%</td><td class="r">83.8%</td><td class="r">346</td></tr>
+<tr><td class="nm">98340</td><td>Kitsap County</td><td class="r">66.2</td><td class="r">71.8%</td><td class="r">85.1%</td><td class="r">1,285</td></tr>
+<tr><td class="nm">98253</td><td>Island County</td><td class="r">66.3</td><td class="r">71.4%</td><td class="r">88.6%</td><td class="r">1,226</td></tr>
+<tr><td class="nm">98940</td><td>Kittitas County</td><td class="r">55.0</td><td class="r">68.4%</td><td class="r">100.0%</td><td class="r">332</td></tr>
+<tr><td class="nm">99167</td><td>Stevens County</td><td class="r">54.8</td><td class="r">65.4%</td><td class="r">91.3%</td><td class="r">356</td></tr>
+<tr><td class="nm">99181</td><td>Stevens County</td><td class="r">62.8</td><td class="r">64.9%</td><td class="r">91.5%</td><td class="r">952</td></tr>
+<tr><td class="nm">98592</td><td>Mason County</td><td class="r">64.7</td><td class="r">64.6%</td><td class="r">83.3%</td><td class="r">922</td></tr>
+<tr><td class="nm">98262</td><td>Whatcom County</td><td class="r">61.1</td><td class="r">63.3%</td><td class="r">88.9%</td><td class="r">458</td></tr>
+<tr><td class="nm">98365</td><td>Jefferson County</td><td class="r">65.1</td><td class="r">61.8%</td><td class="r">89.0%</td><td class="r">2,629</td></tr>
+<tr><td class="nm">98257</td><td>Skagit County</td><td class="r">61.5</td><td class="r">61.4%</td><td class="r">78.2%</td><td class="r">2,033</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block" id="s7">
+      <div class="bhead"><span class="ix">07</span><div><h2>Where your leads come from</h2><p>570 GOAL Home leads matched to a Washington ZIP, by region vs. share of Washington households &middot; Jan 1 to Oct 15, 2026</p></div></div>
+      <div class="panel">
+        <table class="mtable">
+          <thead><tr><th>Region</th><th class="r">Share of WA households</th><th class="r">Home leads</th><th class="r">Share of Home leads</th><th class="r">Lead index</th></tr></thead>
+          <tbody>
+            <tr><td class="nm">Seattle &amp; King County</td><td class="r">30.9%</td><td class="r">125</td><td class="r">21.9%</td><td class="r">71</td></tr>
+<tr><td class="nm">South Sound</td><td class="r">19.6%</td><td class="r">124</td><td class="r">21.8%</td><td class="r">111</td></tr>
+<tr><td class="nm">Puget Sound North</td><td class="r">16.5%</td><td class="r">80</td><td class="r">14.0%</td><td class="r">85</td></tr>
+<tr><td class="nm">Southwest Washington</td><td class="r">9.5%</td><td class="r">65</td><td class="r">11.4%</td><td class="r">120</td></tr>
+<tr><td class="nm">Central Washington</td><td class="r">6.8%</td><td class="r">63</td><td class="r">11.1%</td><td class="r">163</td></tr>
+<tr><td class="nm">Spokane &amp; Northeast</td><td class="r">8.2%</td><td class="r">54</td><td class="r">9.5%</td><td class="r">115</td></tr>
+<tr><td class="nm">Tri-Cities &amp; Southeast</td><td class="r">5.5%</td><td class="r">32</td><td class="r">5.6%</td><td class="r">102</td></tr>
+<tr><td class="nm">Olympic Peninsula &amp; Coast</td><td class="r">3.1%</td><td class="r">27</td><td class="r">4.7%</td><td class="r">155</td></tr>
+          </tbody>
+        </table>
+        <div class="fnote">Lead index compares each region&#39;s share of Home leads with its share of households (100 = in line). Seattle &amp; King County is your largest single source with <b>125</b> Home leads (22%), below its 31% share of Washington households; the 981 Seattle ZIPs, with 15% of households, supplied 51. King (125) and Pierce (87) are your top two counties, and the four counties of the Seattle, Tacoma and South Sound focus area (King, Pierce, Thurston and Kitsap) together hold 50% of households and supplied <b>244</b> Home leads (43%). Leads reach every region of the state: Southwest Washington, Central Washington, Spokane &amp; Northeast and Olympic Peninsula &amp; Coast deliver more than their share of households, and the three regions east of the Cascades supplied 149 Home leads (26%). Not counted in the table: 7 Home leads from Oregon ZIPs outside Washington (97007, 97056, 97206, 97217, 97220, 97266), and 1 from PO-box ZIP 98417, which has no Census profile.</div>
+      </div>
+    </section>
+
+    <section class="block" id="s8" style="margin-bottom:0;">
+      <div class="bhead"><span class="ix">08</span><div><h2>Data &amp; files</h2></div></div>
+      <div class="panel">
+        <ul class="cfg">
+            <li><span class="ck">Source</span><span class="cv">U.S. Census Bureau, American Community Survey 2020&ndash;2024 five-year estimates (released December 2025), tables B01002, B01003, B08201, B11001, B11007, B19013, B25001, B25002, B25003, B25004, B25077. Geography: 2020 ZIP Code Tabulation Areas.</span></li>
+            <li><span class="ck">Coverage</span><span class="cv">597 populated Washington ZIPs. PO-box-only ZIPs have no resident population and no Census profile; traffic from them resolves to the surrounding ZIP. Median income is published for 549 ZIPs and median home value for 544.</span></li>
+            <li><span class="ck">Top-coding</span><span class="cv">The Census caps medians at &ldquo;$250,000 or more&rdquo; for income (3 ZIPs) and &ldquo;$2,000,000 or more&rdquo; for home value (4 ZIPs); those ZIPs are shown at the cap.</span></li>
+            <li><span class="ck">Geography</span><span class="cv">Each ZIP is assigned to the Washington county holding the largest share of its land (2020 ZCTA-to-county relationship file), and the 39 counties are grouped into eight regions. The city column is left blank: no city file was used, so ZIPs are identified by county.</span></li>
+            <li><span class="ck">Leads</span><span class="cv">All 578 GOAL leads for this account, Jan 1 to Oct 15, 2026 (all Home leads; no Auto campaign ran in 2026), counted by ZIP. 570 matched a populated Washington ZIP; 7 came from Oregon ZIPs outside Washington and 1 from PO-box ZIP 98417.</span></li>
+            <li><span class="ck">Precision</span><span class="cv">All values carry ACS margins of error and are strongest for larger ZIPs. Blank means not published, never zero.</span></li>
+            <li><span class="ck">Files</span><span class="cv"><a href="Haley-WA-ZIP-Data-10-15-26.csv" style="color:var(--blue)"><b>Haley-WA-ZIP-Data-10-15-26.csv</b></a> &middot; every ZIP, every column, with the wildfire and earthquake tier from the companion report.</span></li>
+          </ul>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+const fill=()=>{document.querySelectorAll('[data-w]').forEach(b=>{b.style.width=b.dataset.w+'%';});};
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){
+  e.target.querySelectorAll('[data-w]').forEach(b=>{b.style.width=b.dataset.w+'%';});
+  io.unobserve(e.target);}});},{threshold:.25});
+document.querySelectorAll('.fpanel').forEach(el=>io.observe(el));
+setTimeout(fill,900);
+window.addEventListener('beforeprint',fill);
+</script>
+<button class="theme-toggle" type="button" onclick="goalToggleTheme()" aria-label="Switch between light and dark mode" title="Switch light/dark mode">
+<svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+</button>
+</body>
+</html>
