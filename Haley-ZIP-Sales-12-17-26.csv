@@ -1,0 +1,393 @@
+ZIP,City,County,Campaign,Leads,Contacted,Quoted,Sold
+98003,Federal Way,King,Auto,1,0,0,0
+98006,Bellevue,King,Auto,1,0,0,0
+98011,Bothell,King,Auto,1,1,0,0
+98027,Issaquah,King,Auto,1,1,0,0
+98052,Redmond,King,Auto,1,0,0,0
+98056,Renton,King,Auto,1,1,1,0
+98057,Renton,King,Auto,1,1,0,0
+98103,Seattle,King,Auto,1,0,0,0
+98118,Seattle,King,Auto,1,1,1,0
+98125,Seattle,King,Auto,1,0,0,0
+98223,Arlington,Snohomish,Auto,1,0,0,0
+98226,Bellingham,Whatcom,Auto,1,0,0,0
+98266,Maple Falls,Whatcom,Auto,1,0,0,0
+98310,Bremerton,Kitsap,Auto,1,0,0,0
+98354,Milton,Pierce,Auto,1,1,1,0
+98374,Puyallup,Pierce,Auto,1,1,1,0
+98387,Spanaway,Pierce,Auto,2,1,1,0
+98408,Tacoma,Pierce,Auto,1,1,0,0
+98418,Tacoma,Pierce,Auto,1,0,0,0
+98444,Tacoma,Pierce,Auto,1,1,0,0
+98501,Olympia,Thurston,Auto,1,1,0,0
+98502,Olympia,Thurston,Auto,1,0,0,0
+98632,Longview,Cowlitz,Auto,1,1,0,0
+98640,Ocean Park,Pacific,Auto,1,0,0,0
+98665,Vancouver,Clark,Auto,2,2,2,0
+98801,Wenatchee,Chelan,Auto,1,1,0,0
+98816,Chelan,Chelan,Auto,1,1,0,0
+98840,Okanogan,Okanogan,Auto,1,0,0,0
+98922,Cle Elum,Kittitas,Auto,1,1,0,0
+99205,Spokane,Spokane,Auto,1,1,1,0
+99207,Spokane,Spokane,Auto,1,0,0,0
+99301,Pasco,Franklin,Auto,2,1,1,0
+99336,Kennewick,Benton,Auto,2,1,0,0
+99338,Kennewick,Benton,Auto,1,1,1,0
+74015,Broken Artow,Spokane,Home (after hours),1,0,0,0
+97007,Beaverton,Washington,Home (after hours),1,1,0,0
+97056,Scappoose,Columbia,Home (after hours),1,1,0,0
+97206,Portland,Multnomah,Home (after hours),1,1,0,0
+97217,Portland,Multnomah,Home (after hours),1,1,0,0
+97220,Portland,Multnomah,Home (after hours),1,1,0,0
+97266,Portland,Multnomah,Home (after hours),2,2,0,0
+98001,Auburn,King,Home (after hours),7,0,0,0
+98002,Auburn,King,Home (after hours),3,1,1,1
+98003,Federal Way,King,Home (after hours),6,1,1,0
+98004,Bellevue,King,Home (after hours),1,1,1,0
+98005,Bellevue,King,Home (after hours),1,0,0,0
+98006,Bellevue,King,Home (after hours),4,1,0,0
+98007,Bellevue,King,Home (after hours),2,0,0,0
+98010,Black Diamond,King,Home (after hours),1,0,0,0
+98012,Bothell,Snohomish,Home (after hours),4,2,2,0
+98019,Duvall,King,Home (after hours),2,0,0,0
+98020,Edmonds,Snohomish,Home (after hours),1,0,0,0
+98021,Bothell,Snohomish,Home (after hours),1,0,0,0
+98022,Enumclaw,King,Home (after hours),2,0,0,0
+98023,Federal Way,King,Home (after hours),10,1,0,0
+98026,Edmonds,Snohomish,Home (after hours),4,2,2,1
+98027,Issaquah,King,Home (after hours),2,1,1,0
+98028,Kenmore,King,Home (after hours),1,0,0,0
+98030,Kent,King,Home (after hours),1,1,1,0
+98031,Kent,King,Home (after hours),4,0,0,0
+98032,Kent,King,Home (after hours),7,2,2,1
+98034,Kirkland,King,Home (after hours),2,1,1,1
+98037,Lynnwood,Snohomish,Home (after hours),4,1,0,0
+98038,Maple Valley,King,Home (after hours),2,1,1,0
+98040,Mercer Island,King,Home (after hours),3,0,0,0
+98042,Covington,King,Home (after hours),8,3,2,0
+98043,Mountlake Terrace,Snohomish,Home (after hours),4,1,1,0
+98045,North Bend 98045,King,Home (after hours),2,1,1,0
+98047,Pacific,King,Home (after hours),1,1,0,0
+98052,Adelaide,King,Home (after hours),1,0,0,0
+98053,Redmond,King,Home (after hours),1,1,1,0
+98055,Renton,King,Home (after hours),2,0,0,0
+98056,Renton,King,Home (after hours),2,1,1,0
+98057,Renton,King,Home (after hours),2,0,0,0
+98058,Renton,King,Home (after hours),6,1,1,0
+98059,Renton,King,Home (after hours),3,1,1,0
+98070,Vashon,King,Home (after hours),1,0,0,0
+98077,Woodinville,King,Home (after hours),1,0,0,0
+98087,Lynnwood,Snohomish,Home (after hours),3,2,1,0
+98092,Auburn,King,Home (after hours),4,3,2,0
+98101,Seattle,King,Home (after hours),1,1,1,0
+98104,Seattle,King,Home (after hours),2,1,1,0
+98105,Seattle,King,Home (after hours),1,0,0,0
+98106,Seattle,King,Home (after hours),7,2,2,0
+98108,Seattle,King,Home (after hours),1,0,0,0
+98115,Seattle,King,Home (after hours),1,0,0,0
+98117,Seattle,King,Home (after hours),2,0,0,0
+98118,Seattle,King,Home (after hours),1,1,0,0
+98122,Seattle,King,Home (after hours),4,3,2,1
+98125,Seattle,King,Home (after hours),3,1,1,0
+98126,Seattle,King,Home (after hours),3,1,1,0
+98133,Seattle,King,Home (after hours),5,1,0,0
+98136,Seattle,King,Home (after hours),2,0,0,0
+98144,Seattle,King,Home (after hours),1,0,0,0
+98146,Seattle,King,Home (after hours),2,2,2,1
+98164,Seattle,King,Home (after hours),2,1,1,0
+98166,Burien,King,Home (after hours),2,2,1,0
+98168,Seattle,King,Home (after hours),3,1,1,0
+98177,Shoreline,King,Home (after hours),1,0,0,0
+98178,Seattle,King,Home (after hours),5,2,2,0
+98188,Seatac,King,Home (after hours),10,4,2,0
+98198,Seatac,King,Home (after hours),9,2,2,0
+98199,Seattle,King,Home (after hours),1,1,0,0
+98201,Everett,Snohomish,Home (after hours),2,0,0,0
+98203,Everett,Snohomish,Home (after hours),4,2,1,0
+98204,Everett,Snohomish,Home (after hours),3,1,1,0
+98208,Everett,Snohomish,Home (after hours),4,0,0,0
+98221,Anacortes,Skagit,Home (after hours),4,1,0,0
+98223,Arlington,Snohomish,Home (after hours),4,1,1,0
+98226,Bellingham,Whatcom,Home (after hours),7,2,2,0
+98229,Bellingham,Whatcom,Home (after hours),2,1,1,0
+98230,Blaine,Whatcom,Home (after hours),3,1,1,0
+98233,Burlington,Skagit,Home (after hours),2,1,0,0
+98236,Clinton,Island,Home (after hours),1,1,1,0
+98239,Coupeville,Island,Home (after hours),1,1,1,0
+98241,Darrington,Snohomish,Home (after hours),1,0,0,0
+98244,Deming,Whatcom,Home (after hours),1,0,0,0
+98248,Ferndale,Whatcom,Home (after hours),4,1,1,0
+98250,Friday Harbor,San Juan,Home (after hours),1,0,0,0
+98252,Granite Falls,Snohomish,Home (after hours),6,3,1,1
+98258,Lake Stevens,Snohomish,Home (after hours),2,0,0,0
+98260,Langley,Island,Home (after hours),2,1,0,0
+98264,Lynden,Whatcom,Home (after hours),2,0,0,0
+98266,Maple Falls,Whatcom,Home (after hours),1,1,1,0
+98270,Marysville,Snohomish,Home (after hours),3,1,1,1
+98271,Marysville,Snohomish,Home (after hours),3,2,1,0
+98272,Monroe,Snohomish,Home (after hours),2,0,0,0
+98273,Mount Vernon,Skagit,Home (after hours),2,1,1,0
+98274,Mount Vernon,Skagit,Home (after hours),2,0,0,0
+98275,Mukilteo,Snohomish,Home (after hours),6,1,1,0
+98277,0Ak Harbor,Island,Home (after hours),2,0,0,0
+98282,Camano,Island,Home (after hours),6,0,0,0
+98284,Sedro-Woolley,Skagit,Home (after hours),4,0,0,0
+98288,Skykomish,King,Home (after hours),3,0,0,0
+98290,Snohomish,Snohomish,Home (after hours),2,1,1,1
+98292,Stanwood,Snohomish,Home (after hours),1,0,0,0
+98294,Sultan,Snohomish,Home (after hours),1,0,0,0
+98295,Sumas,Whatcom,Home (after hours),1,0,0,0
+98296,Snohomish,Snohomish,Home (after hours),1,0,0,0
+98304,Ashford,Pierce,Home (after hours),1,0,0,0
+98310,Bremerton,Kitsap,Home (after hours),4,0,0,0
+98311,Bremerton,Kitsap,Home (after hours),1,1,1,0
+98312,Bremerton,Kitsap,Home (after hours),3,2,1,0
+98321,Buckley,Pierce,Home (after hours),7,2,1,0
+98328,Eatonville,Pierce,Home (after hours),1,0,0,0
+98329,Gig Harbor,Pierce,Home (after hours),3,0,0,0
+98332,Gig Harbor,Pierce,Home (after hours),2,1,1,0
+98335,Gig Harbor,Pierce,Home (after hours),4,1,1,0
+98337,Bremerton,Kitsap,Home (after hours),1,1,1,0
+98338,Graham,Pierce,Home (after hours),2,1,1,1
+98359,Olalla,Kitsap,Home (after hours),1,0,0,0
+98360,Orting,Pierce,Home (after hours),4,1,1,0
+98362,Port Angeles,Clallam,Home (after hours),2,1,1,0
+98363,Port Angeles,Clallam,Home (after hours),4,1,1,0
+98366,Port Orchard,Kitsap,Home (after hours),3,0,0,0
+98367,Port Orchard,Kitsap,Home (after hours),2,1,1,0
+98370,Poulsbo,Kitsap,Home (after hours),4,1,1,0
+98371,Puyallup,Pierce,Home (after hours),2,1,1,0
+98372,Puyallup,Pierce,Home (after hours),4,1,1,1
+98374,Puyallup,Pierce,Home (after hours),13,2,1,0
+98375,Puyallup,Pierce,Home (after hours),6,0,0,0
+98382,Sequim,Clallam,Home (after hours),5,1,0,0
+98383,Silverdale,Kitsap,Home (after hours),1,0,0,0
+98387,Spanaway,Pierce,Home (after hours),9,7,3,1
+98388,Steilacoom,Pierce,Home (after hours),1,0,0,0
+98390,Sumner,Pierce,Home (after hours),1,0,0,0
+98391,Bonney Lake,Pierce,Home (after hours),7,2,2,1
+98394,Vaughn,Pierce,Home (after hours),1,0,0,0
+98402,Tacoma,Pierce,Home (after hours),1,0,0,0
+98404,Tacoma,Pierce,Home (after hours),4,2,1,0
+98405,Tacoma,Pierce,Home (after hours),2,1,1,0
+98407,Tacoma,Pierce,Home (after hours),1,1,1,1
+98408,Tacoma,Pierce,Home (after hours),4,2,0,0
+98409,Tacoma,Pierce,Home (after hours),4,0,0,0
+98417,Manhattan Beach,Pierce,Home (after hours),1,1,1,0
+98418,Tacoma,Pierce,Home (after hours),2,0,0,0
+98422,Tacoma,Pierce,Home (after hours),2,2,2,0
+98424,Fife,Pierce,Home (after hours),4,1,1,0
+98444,Tacoma,Pierce,Home (after hours),8,2,2,1
+98445,Tacoma,Pierce,Home (after hours),7,0,0,0
+98446,Tacoma,Pierce,Home (after hours),3,1,1,0
+98465,Tacoma,Pierce,Home (after hours),1,0,0,0
+98466,Tacoma,Pierce,Home (after hours),2,1,1,0
+98498,Lakewood,Pierce,Home (after hours),3,1,1,0
+98499,Lakewood,Pierce,Home (after hours),3,0,0,0
+98501,Tumwater,Thurston,Home (after hours),3,2,1,0
+98502,Olympia,Thurston,Home (after hours),5,1,1,0
+98503,Olympia,Thurston,Home (after hours),2,0,0,0
+98506,Olympia,Thurston,Home (after hours),1,0,0,0
+98512,Olympia,Thurston,Home (after hours),2,1,1,0
+98513,Lacey,Thurston,Home (after hours),7,3,2,1
+98516,Olympia,Thurston,Home (after hours),1,0,0,0
+98520,Aberdeen,Grays Harbor,Home (after hours),3,0,0,0
+98524,Allyn,Mason,Home (after hours),4,1,1,0
+98528,Belfair,Mason,Home (after hours),2,0,0,0
+98531,Centralia,Lewis,Home (after hours),4,1,1,0
+98532,Chehalis,Lewis,Home (after hours),4,0,0,0
+98541,Elma,Grays Harbor,Home (after hours),1,1,1,1
+98546,Grapeview,Mason,Home (after hours),1,0,0,0
+98550,Hoquiam,Grays Harbor,Home (after hours),3,1,1,0
+98568,Oakville,Grays Harbor,Home (after hours),1,0,0,0
+98569,Ocean Shores,Grays Harbor,Home (after hours),4,2,1,0
+98572,Pe Ell,Lewis,Home (after hours),2,0,0,0
+98576,Rainier,Thurston,Home (after hours),2,1,0,0
+98577,Raymond,Pacific,Home (after hours),2,1,1,0
+98579,Roshester,Thurston,Home (after hours),1,1,1,0
+98580,Roy,Pierce,Home (after hours),1,0,0,0
+98584,Shelton,Mason,Home (after hours),1,0,0,0
+98586,South Bend,Pacific,Home (after hours),1,1,1,0
+98589,Tenino,Thurston,Home (after hours),1,0,0,0
+98590,Tokeland,Pacific,Home (after hours),1,1,1,0
+98591,Toledo,Lewis,Home (after hours),1,1,1,0
+98592,Union,Mason,Home (after hours),1,0,0,0
+98597,Yelm,Thurston,Home (after hours),2,0,0,0
+98604,Battle Ground,Clark,Home (after hours),2,1,1,0
+98606,Brush Prairie,Clark,Home (after hours),2,1,1,0
+98607,Camas,Clark,Home (after hours),3,0,0,0
+98610,Carson,Skamania,Home (after hours),4,1,1,1
+98612,Cathlamet,Wahkiakum,Home (after hours),3,1,1,0
+98614,Chinook,Pacific,Home (after hours),2,2,1,0
+98620,Goldendale,Klickitat,Home (after hours),1,0,0,0
+98624,Ilwaco,Pacific,Home (after hours),1,0,0,0
+98625,Kalama,Cowlitz,Home (after hours),1,0,0,0
+98626,Kelso,Cowlitz,Home (after hours),5,2,2,0
+98629,La Center,Clark,Home (after hours),3,1,1,0
+98632,Longview,Cowlitz,Home (after hours),9,3,2,0
+98640,Ocean Park,Pacific,Home (after hours),1,0,0,0
+98642,Ridgefield,Clark,Home (after hours),4,0,0,0
+98648,Stevenson,Skamania,Home (after hours),1,0,0,0
+98649,Toutle,Cowlitz,Home (after hours),1,0,0,0
+98650,Trout Lake,Klickitat,Home (after hours),2,1,1,0
+98661,Vancouver,Clark,Home (after hours),1,0,0,0
+98662,Vancouver,Clark,Home (after hours),4,1,0,0
+98663,Vancouver,Clark,Home (after hours),1,0,0,0
+98664,Vancouver,Clark,Home (after hours),2,1,1,0
+98665,Vancouver,Clark,Home (after hours),7,1,1,0
+98671,Washougal,Clark,Home (after hours),2,0,0,0
+98672,White Salmon,Klickitat,Home (after hours),1,1,0,0
+98682,Vancouver,Clark,Home (after hours),9,2,2,0
+98683,Vancouver,Clark,Home (after hours),5,0,0,0
+98684,Vancouver,Clark,Home (after hours),5,4,3,0
+98685,Vancouver,Clark,Home (after hours),4,2,2,0
+98686,Vancouver,Clark,Home (after hours),4,1,1,1
+98801,Wenatchee,Chelan,Home (after hours),7,1,1,0
+98802,East Wenatchee,Douglas,Home (after hours),4,1,0,0
+98812,Brewster,Okanogan,Home (after hours),1,0,0,0
+98815,Cashmere,Chelan,Home (after hours),2,0,0,0
+98816,Chelan,Chelan,Home (after hours),1,1,1,1
+98822,Entiat,Chelan,Home (after hours),2,0,0,0
+98823,Ephrata,Grant,Home (after hours),2,1,1,0
+98826,Leavenworth,Chelan,Home (after hours),2,0,0,0
+98828,Malaga,Chelan,Home (after hours),2,1,1,0
+98831,Manson,Chelan,Home (after hours),3,0,0,0
+98836,Monitor,Chelan,Home (after hours),2,1,2,0
+98837,Moses Lake,Grant,Home (after hours),4,0,0,0
+98840,Okanogan,Okanogan,Home (after hours),2,1,1,0
+98841,Omak,Okanogan,Home (after hours),4,2,2,1
+98844,Oroville,Okanogan,Home (after hours),2,0,0,0
+98847,Peshastin,Chelan,Home (after hours),1,0,0,0
+98848,Quincy,Grant,Home (after hours),3,0,0,0
+98855,Aeneas,Okanogan,Home (after hours),2,0,0,0
+98857,Warden,Grant,Home (after hours),1,1,1,0
+98901,Yakima,Yakima,Home (after hours),5,1,0,0
+98902,Yakima,Yakima,Home (after hours),11,4,3,0
+98903,Yakima,Yakima,Home (after hours),3,0,0,0
+98908,Yakima,Yakima,Home (after hours),9,4,3,0
+98926,Ellensburg,Kittitas,Home (after hours),4,3,1,0
+98930,Grandview,Yakima,Home (after hours),5,0,0,0
+98937,Naches,Yakima,Home (after hours),2,0,0,0
+98942,Selah,Yakima,Home (after hours),4,0,0,0
+98944,Sunnyside,Yakima,Home (after hours),2,1,1,0
+98948,Toppenish,Yakima,Home (after hours),1,1,1,0
+98951,Wapato,Yakima,Home (after hours),1,0,0,0
+98953,Zillah,Yakima,Home (after hours),1,0,0,0
+99001,Airway Heights,Spokane,Home (after hours),1,0,0,0
+99003,Chattaroy,Spokane,Home (after hours),1,1,0,0
+99004,Cheney,Spokane,Home (after hours),7,1,1,0
+99005,Colbert,Spokane,Home (after hours),1,0,0,0
+99006,Deer Park,Spokane,Home (after hours),1,0,0,0
+99014,Four Lakes,Spokane,Home (after hours),1,0,0,0
+99019,Liberty Lake,Spokane,Home (after hours),1,0,0,0
+99021,Mead,Spokane,Home (after hours),3,0,0,0
+99022,Medical Lake,Spokane,Home (after hours),1,0,0,0
+99025,Newman Lake,Spokane,Home (after hours),3,1,1,0
+99026,Nine Mile Falls,Spokane,Home (after hours),1,0,0,0
+99037,Spokane Valley,Spokane,Home (after hours),2,0,0,0
+99040,Wellpinit,Stevens,Home (after hours),1,0,0,0
+99114,Colville,Stevens,Home (after hours),5,2,1,1
+99163,Pullman,Whitman,Home (after hours),1,0,0,0
+99201,Spo,Spokane,Home (after hours),1,0,0,0
+99202,Spokane,Spokane,Home (after hours),6,1,0,0
+99203,Spokane,Spokane,Home (after hours),2,0,0,0
+99205,Spokane,Spokane,Home (after hours),6,2,2,0
+99206,Spokane,Spokane,Home (after hours),4,1,1,0
+99207,Spokane,Spokane,Home (after hours),6,1,1,0
+99208,Spokane,Spokane,Home (after hours),2,1,1,0
+99212,Spokane,Spokane,Home (after hours),3,2,1,0
+99216,Spokane Valley,Spokane,Home (after hours),1,0,0,0
+99217,Spokane,Spokane,Home (after hours),2,1,1,0
+99218,Spokane,Spokane,Home (after hours),3,2,0,0
+99224,Spokane,Spokane,Home (after hours),5,1,0,0
+99301,Pasco,Franklin,Home (after hours),9,1,0,0
+99323,Burbank,Walla Walla,Home (after hours),1,0,0,0
+99328,Dayton,Columbia,Home (after hours),1,0,0,0
+99336,Kennewick,Benton,Home (after hours),9,2,2,0
+99337,Kennewick,Benton,Home (after hours),1,1,1,0
+99338,Richland,Benton,Home (after hours),2,1,1,0
+99344,Othello,Adams,Home (after hours),4,0,0,0
+99350,Prosser,Benton,Home (after hours),3,0,0,0
+99352,Richland,Benton,Home (after hours),5,1,0,0
+99353,West Richland,Benton,Home (after hours),4,0,0,0
+99354,Richland,Benton,Home (after hours),1,0,0,0
+99362,Walla Walla,Walla Walla,Home (after hours),4,0,0,0
+98002,Auburn,King,Home (business hours),1,0,0,0
+98003,Federal Way,King,Home (business hours),3,0,0,0
+98012,Bothell,Snohomish,Home (business hours),1,0,0,0
+98021,Bothell,Snohomish,Home (business hours),1,1,1,0
+98030,Kent,King,Home (business hours),1,1,1,0
+98037,Lynnwood,Snohomish,Home (business hours),1,1,1,0
+98042,Kent,King,Home (business hours),1,0,0,0
+98043,Mountlake Terrace,Snohomish,Home (business hours),2,1,1,0
+98055,Renton,King,Home (business hours),1,1,1,1
+98059,Renton,King,Home (business hours),1,1,1,0
+98108,Seattle,King,Home (business hours),2,1,1,0
+98168,Seattle,King,Home (business hours),1,0,0,0
+98203,Everett,Snohomish,Home (business hours),1,1,1,0
+98204,Everett,Snohomish,Home (business hours),1,0,0,0
+98208,Everett,Snohomish,Home (business hours),1,1,1,0
+98220,Acme,Whatcom,Home (business hours),1,0,0,0
+98226,Bellingham,Whatcom,Home (business hours),1,0,1,0
+98229,Bellingham,Whatcom,Home (business hours),1,1,1,0
+98244,Deming,Whatcom,Home (business hours),2,2,1,0
+98270,Marysville,Snohomish,Home (business hours),1,0,0,0
+98272,Monroe,Snohomish,Home (business hours),1,1,1,0
+98273,Mount Vernon,Skagit,Home (business hours),2,1,1,0
+98277,Oak Harbor,Island,Home (business hours),1,0,0,0
+98284,Sedro Woolley,Skagit,Home (business hours),4,0,0,0
+98292,Stanwood,Snohomish,Home (business hours),1,0,0,0
+98310,Bremerton,Kitsap,Home (business hours),2,1,1,1
+98329,Gig Harbor,Pierce,Home (business hours),1,1,1,0
+98332,Gig Harbor,Pierce,Home (business hours),1,1,1,0
+98346,Kingston,Kitsap,Home (business hours),3,2,2,0
+98356,Morton,Lewis,Home (business hours),1,1,1,0
+98362,Port Angeles,Clallam,Home (business hours),1,0,0,0
+98368,Port Townsend,Jefferson,Home (business hours),1,1,1,0
+98372,Puyallup,Pierce,Home (business hours),1,1,1,0
+98374,Puyallup,Pierce,Home (business hours),1,1,1,0
+98375,Puyallup,Pierce,Home (business hours),1,0,0,0
+98382,Sequim,Clallam,Home (business hours),2,1,1,0
+98387,Spanaway,Pierce,Home (business hours),2,1,2,0
+98391,Bonney Lake,Pierce,Home (business hours),1,1,1,0
+98404,Tacoma,Pierce,Home (business hours),2,0,0,0
+98408,Tacoma,Pierce,Home (business hours),1,1,1,0
+98409,Tacoma,Pierce,Home (business hours),1,1,1,0
+98444,Tacoma,Pierce,Home (business hours),2,1,1,0
+98445,Tacoma,Pierce,Home (business hours),2,1,0,0
+98446,Tacoma,Pierce,Home (business hours),1,1,1,0
+98465,Tacoma,Pierce,Home (business hours),1,0,0,0
+98466,Tacoma,Pierce,Home (business hours),1,1,1,0
+98498,Lakewood,Pierce,Home (business hours),2,2,2,0
+98501,Olympia,Thurston,Home (business hours),1,1,1,0
+98512,Olympia,Thurston,Home (business hours),1,0,0,0
+98513,Olympia,Thurston,Home (business hours),1,0,0,0
+98520,Aberdeen,Grays Harbor,Home (business hours),1,1,1,0
+98524,Grapeview,Mason,Home (business hours),1,1,0,0
+98546,Grapeview,Mason,Home (business hours),1,0,0,0
+98604,Battle Ground,Clark,Home (business hours),1,1,1,1
+98610,Carson,Skamania,Home (business hours),2,0,0,0
+98626,Kelso,Cowlitz,Home (business hours),2,1,1,0
+98640,Ocean Park,Pacific,Home (business hours),1,0,1,0
+98642,Ridgefield,Clark,Home (business hours),1,1,1,0
+98664,Vancouver,Clark,Home (business hours),1,0,0,0
+98665,Vancouver,Clark,Home (business hours),2,1,1,0
+98674,Woodland,Cowlitz,Home (business hours),1,1,1,0
+98682,Vancouver,Clark,Home (business hours),1,1,1,0
+98683,Vancouver,Clark,Home (business hours),1,1,1,0
+98802,East Wenatchee,Douglas,Home (business hours),1,1,1,0
+98823,Ephrata,Grant,Home (business hours),1,1,1,0
+98843,Orondo,Douglas,Home (business hours),1,1,1,0
+98844,Oroville,Okanogan,Home (business hours),1,0,0,0
+98903,Yakima,Yakima,Home (business hours),1,1,0,0
+98908,Yakima,Yakima,Home (business hours),1,0,0,0
+98922,Cle Elum,Kittitas,Home (business hours),1,1,1,0
+98936,Moxee,Yakima,Home (business hours),1,0,0,0
+98942,Selah,Yakima,Home (business hours),2,1,1,0
+99004,Cheney,Spokane,Home (business hours),1,0,0,0
+99025,Newman Lake,Spokane,Home (business hours),1,1,1,0
+99181,Valley,Stevens,Home (business hours),1,1,1,0
+99206,Spokane,Spokane,Home (business hours),1,1,1,0
+99207,Spokane,Spokane,Home (business hours),3,1,1,0
+99212,Spokane Valley,Spokane,Home (business hours),1,0,0,0
+99217,Spokane,Spokane,Home (business hours),1,1,1,0

@@ -6,17 +6,54 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/Haley-Campaign-Overview-Since-Launch-10-15-26",
+      "destination": "/Haley-Campaign-Overview-Since-Launch-12-17-26",
+      "permanent": false
+    },
+    {
+      "source": "/Haley-Home-Campaign-Performance-Since-Launch-10-15-26",
+      "destination": "/Haley-Home-Campaign-Performance-Since-Launch-12-17-26",
+      "permanent": false
+    },
+    {
+      "source": "/Haley-Auto-Campaign-Performance-Since-Launch-10-15-26",
+      "destination": "/Haley-Auto-Campaign-Performance-Since-Launch-12-17-26",
+      "permanent": false
+    },
+    {
+      "source": "/Haley-Inbound-Call-Review-10-15-26",
+      "destination": "/Haley-Inbound-Call-Review-12-17-26",
+      "permanent": false
     }
   ]
 }
